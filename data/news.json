@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:27:29+08:00",
+  "updated_at": "2026-12-28T04:46:38+08:00",
   "window_days": 30,
   "item_count": 1800,
   "taxonomy": {
@@ -7,17 +7,17 @@
       {
         "id": "gpt",
         "name": "GPT",
-        "count": 51
+        "count": 53
       },
       {
         "id": "claude",
         "name": "Claude",
-        "count": 198
+        "count": 196
       },
       {
         "id": "gemini",
         "name": "Gemini",
-        "count": 22
+        "count": 23
       },
       {
         "id": "llama",
@@ -37,7 +37,7 @@
       {
         "id": "grok",
         "name": "Grok",
-        "count": 8
+        "count": 7
       },
       {
         "id": "mistral",
@@ -57,7 +57,7 @@
       {
         "id": "hunyuan",
         "name": "混元",
-        "count": 16
+        "count": 15
       },
       {
         "id": "glm",
@@ -129,12 +129,12 @@
       {
         "id": "text",
         "name": "文本",
-        "count": 67
+        "count": 68
       },
       {
         "id": "multimodal",
         "name": "多模态",
-        "count": 19
+        "count": 18
       },
       {
         "id": "image",
@@ -154,12 +154,12 @@
       {
         "id": "coding",
         "name": "编程",
-        "count": 128
+        "count": 127
       },
       {
         "id": "agent",
         "name": "Agent",
-        "count": 257
+        "count": 256
       },
       {
         "id": "reasoning",
@@ -174,7 +174,7 @@
       {
         "id": "robotics",
         "name": "机器人",
-        "count": 81
+        "count": 79
       },
       {
         "id": "science",
@@ -194,24 +194,24 @@
       {
         "id": "chip",
         "name": "算力芯片",
-        "count": 178
+        "count": 180
       },
       {
         "id": "safety",
         "name": "安全对齐",
-        "count": 100
+        "count": 104
       }
     ],
     "types": [
       {
         "id": "release",
         "name": "发布",
-        "count": 370
+        "count": 369
       },
       {
         "id": "research",
         "name": "研究论文",
-        "count": 349
+        "count": 351
       },
       {
         "id": "business",
@@ -221,12 +221,12 @@
       {
         "id": "policy",
         "name": "政策/安全",
-        "count": 79
+        "count": 80
       },
       {
         "id": "opensource",
         "name": "开源",
-        "count": 108
+        "count": 107
       },
       {
         "id": "review",
@@ -236,7 +236,7 @@
       {
         "id": "product",
         "name": "产品更新",
-        "count": 177
+        "count": 176
       },
       {
         "id": "opinion",
@@ -248,7 +248,7 @@
       {
         "id": "x",
         "name": "推特",
-        "count": 129
+        "count": 130
       }
     ]
   },
@@ -294,16 +294,6 @@
       "count": 9
     },
     {
-      "id": "x-hunyuan",
-      "name": "混元（推特）",
-      "home": "https://x.com/TencentHunyuan",
-      "region": "cn",
-      "official": true,
-      "ok": true,
-      "error": "",
-      "count": 8
-    },
-    {
       "id": "anthropic",
       "name": "Anthropic",
       "home": "https://www.anthropic.com/news",
@@ -324,13 +314,23 @@
       "count": 7
     },
     {
+      "id": "x-hunyuan",
+      "name": "混元（推特）",
+      "home": "https://x.com/TencentHunyuan",
+      "region": "cn",
+      "official": true,
+      "ok": true,
+      "error": "",
+      "count": 7
+    },
+    {
       "id": "x-claude",
       "name": "Claude（推特）",
       "home": "https://x.com/claudeai",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 6
     },
     {
@@ -349,8 +349,8 @@
       "home": "https://x.com/OpenAI",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 6
     },
     {
@@ -359,8 +359,8 @@
       "home": "https://x.com/AnthropicAI",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 5
     },
     {
@@ -369,8 +369,8 @@
       "home": "https://x.com/GoogleDeepMind",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 5
     },
     {
@@ -379,8 +379,8 @@
       "home": "https://x.com/OpenAIDevs",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 5
     },
     {
@@ -429,8 +429,8 @@
       "home": "https://x.com/GoogleAI",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 2
     },
     {
@@ -469,8 +469,8 @@
       "home": "https://x.com/MSFTCopilot",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 2
     },
     {
@@ -509,8 +509,8 @@
       "home": "https://x.com/GeminiApp",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 1
     },
     {
@@ -619,8 +619,8 @@
       "home": "https://x.com/AIatMeta",
       "region": "intl",
       "official": true,
-      "ok": false,
-      "error": "RuntimeError: 未能取得订阅",
+      "ok": true,
+      "error": "",
       "count": 0
     },
     {
@@ -741,7 +741,7 @@
       "official": false,
       "ok": true,
       "error": "",
-      "count": 438
+      "count": 434
     },
     {
       "id": "ithome",
@@ -781,7 +781,7 @@
       "official": false,
       "ok": true,
       "error": "",
-      "count": 122
+      "count": 125
     },
     {
       "id": "qbitai",
@@ -811,17 +811,7 @@
       "official": false,
       "ok": true,
       "error": "",
-      "count": 47
-    },
-    {
-      "id": "ft",
-      "name": "Financial Times",
-      "home": "https://www.ft.com/artificial-intelligence",
-      "region": "intl",
-      "official": false,
-      "ok": true,
-      "error": "",
-      "count": 39
+      "count": 48
     },
     {
       "id": "x-jiqizhixin",
@@ -831,7 +821,7 @@
       "official": false,
       "ok": true,
       "error": "",
-      "count": 38
+      "count": 40
     },
     {
       "id": "leiphone",
@@ -841,7 +831,17 @@
       "official": false,
       "ok": false,
       "error": "http none",
-      "count": 38
+      "count": 36
+    },
+    {
+      "id": "ft",
+      "name": "Financial Times",
+      "home": "https://www.ft.com/artificial-intelligence",
+      "region": "intl",
+      "official": false,
+      "ok": true,
+      "error": "",
+      "count": 35
     },
     {
       "id": "techcrunch",
@@ -851,7 +851,7 @@
       "official": false,
       "ok": true,
       "error": "",
-      "count": 32
+      "count": 34
     },
     {
       "id": "tmtpost",
@@ -901,7 +901,7 @@
       "official": false,
       "ok": true,
       "error": "",
-      "count": 18
+      "count": 20
     },
     {
       "id": "wired",
@@ -1004,6 +1004,16 @@
       "count": 2
     },
     {
+      "id": "caixin",
+      "name": "财新",
+      "home": "https://www.caixin.com",
+      "region": "cn",
+      "official": false,
+      "ok": true,
+      "error": "",
+      "count": 2
+    },
+    {
       "id": "oneusefulthing",
       "name": "One Useful Thing",
       "home": "https://www.oneusefulthing.org/",
@@ -1017,16 +1027,6 @@
       "id": "yicai",
       "name": "第一财经",
       "home": "https://www.yicai.com",
-      "region": "cn",
-      "official": false,
-      "ok": true,
-      "error": "",
-      "count": 1
-    },
-    {
-      "id": "caixin",
-      "name": "财新",
-      "home": "https://www.caixin.com",
       "region": "cn",
       "official": false,
       "ok": true,
@@ -1126,6 +1126,363 @@
   ],
   "items": [
     {
+      "id": "a21a9d5a1f62bdaf",
+      "title": "Falcon cuts trainable parameters by 91.9% and GPU forward-pass time by 11.1x versus causal…",
+      "url": "https://x.com/jiqizhixin/status/2137286647800594474",
+      "source_id": "x-jiqizhixin",
+      "source_name": "机器之心（推特）",
+      "source_home": "https://x.com/jiqizhixin",
+      "published": "2026-12-28T04:37:00+08:00",
+      "excerpt": "AV-TFGridNet under the paper's evaluation protocol. Researchers from Tsinghua University, Qinghai University and collaborators introduce this streaming audio-visual speaker extraction method in an arXiv paper",
+      "lang": "en",
+      "region": "cn",
+      "models": [],
+      "topics": [
+        "chip"
+      ],
+      "types": [
+        "release",
+        "research"
+      ],
+      "platforms": [
+        "x"
+      ],
+      "title_zh": "与因果模型相比，Falcon 将可训练参数减少了 91.9%，GPU 前向传递时间减少了 11.1 倍……",
+      "excerpt_zh": "论文评估协议下的AV-TFGridNet。清华大学、青海大学的研究人员及合作者在 arXiv 论文中介绍了这种流式视听说话人提取方法",
+      "engagement": {
+        "likes": 1,
+        "retweets": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "views": 132
+      }
+    },
+    {
+      "id": "d88113a135e52979",
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "url": "https://infoq.cn/article/vclI0CLu3xz0Odf67aaq",
+      "source_id": "infoq-cn",
+      "source_name": "InfoQ 中国",
+      "source_home": "https://www.infoq.cn/",
+      "published": "2026-12-28T04:26:01+08:00",
+      "excerpt": "",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [
+        "coding",
+        "agent"
+      ],
+      "types": []
+    },
+    {
+      "id": "30f28917bf328341",
+      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+      "url": "https://infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb",
+      "source_id": "infoq-cn",
+      "source_name": "InfoQ 中国",
+      "source_home": "https://www.infoq.cn/",
+      "published": "2026-12-28T04:21:43+08:00",
+      "excerpt": "",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [
+        "agent"
+      ],
+      "types": []
+    },
+    {
+      "id": "ee7dbe58634772cf",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_home": "https://techcrunch.com/category/artificial-intelligence/",
+      "published": "2026-12-28T03:32:22+08:00",
+      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "lang": "en",
+      "region": "intl",
+      "models": [
+        "gemini"
+      ],
+      "topics": [
+        "safety"
+      ],
+      "types": [],
+      "title_zh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+      "excerpt_zh": "对于科技公司来说，以安全的名义限制人工智能模型的功能可能是一个令人担忧的决定。"
+    },
+    {
+      "id": "308ef73869abfa21",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source_id": "hackernews",
+      "source_name": "Hacker News",
+      "source_home": "https://news.ycombinator.com/",
+      "published": "2026-12-28T03:28:49+08:00",
+      "excerpt": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 46 # Comments: 8",
+      "lang": "en",
+      "region": "intl",
+      "models": [],
+      "topics": [],
+      "types": [],
+      "title_zh": "AI债务保险成本飙升至创纪录水平",
+      "excerpt_zh": "文章网址：https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de 评论网址：https://news.ycombinator.com/item?id=51077249 积分：46 # 评论：8",
+      "engagement": {
+        "points": 46,
+        "comments": 8
+      }
+    },
+    {
+      "id": "e2a0e82354326e85",
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source_id": "hackernews",
+      "source_name": "Hacker News",
+      "source_home": "https://news.ycombinator.com/",
+      "published": "2026-12-28T03:18:59+08:00",
+      "excerpt": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 76 # Comments: 65",
+      "lang": "en",
+      "region": "intl",
+      "models": [],
+      "topics": [],
+      "types": [],
+      "title_zh": "2027 年人工智能不会做的事情",
+      "excerpt_zh": "文章网址：https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 评论网址：https://news.ycombinator.com/item?id=51077159 积分：76 # 评论：65",
+      "engagement": {
+        "points": 76,
+        "comments": 65
+      }
+    },
+    {
+      "id": "58fe49936b0d92d7",
+      "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+      "url": "https://news.ycombinator.com/item?id=51076993",
+      "source_id": "hackernews",
+      "source_name": "Hacker News",
+      "source_home": "https://news.ycombinator.com/",
+      "published": "2026-12-28T03:03:14+08:00",
+      "excerpt": "As in the title, I see multiple leading questions in Ask HN discussions heavily boosting AI's omnipotence and extreme market share of all code and solutions present in software companies",
+      "lang": "en",
+      "region": "intl",
+      "models": [],
+      "topics": [],
+      "types": [],
+      "title_zh": "问 HN：最近这个论坛上的 AI 精神病心理治疗怎么样了？",
+      "excerpt_zh": "正如标题所示，我在 Ask HN 讨论中看到了多个主要问题，这些问题极大地提升了人工智能的无所不能性以及软件公司中所有代码和解决方案的极端市场份额"
+    },
+    {
+      "id": "f5369374515f1bea",
+      "title": "Google为Gemini新增密码分析防护措施 防止AI破解加密系统",
+      "url": "https://cnbeta.com.tw/articles/tech/1592822.htm",
+      "source_id": "cnbeta",
+      "source_name": "cnBeta",
+      "source_home": "https://www.cnbeta.com.tw/",
+      "published": "2026-12-28T02:28:52+08:00",
+      "excerpt": "本月早些时候，美国国家安全局（NSA）发布紧急公告，要求各机构和组织加快向后量子密码学（PQC）过渡。这份公告发布的背景是，多家领先的人工智能公司私下披露了近期的一些发现，这些发现会影响目前正在使用的密码系统的安全性。 阅读全文",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [
+        "safety"
+      ],
+      "types": [
+        "release"
+      ]
+    },
+    {
+      "id": "1945c7001d1eff84",
+      "title": "The important ChatGPT security settings you should be using",
+      "url": "https://engadget.com/2354318/important-chatgpt-security-settings-should-be-using",
+      "source_id": "engadget",
+      "source_name": "Engadget",
+      "source_home": "https://www.engadget.com/",
+      "published": "2026-12-28T02:15:00+08:00",
+      "excerpt": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
+      "lang": "en",
+      "region": "intl",
+      "models": [
+        "gpt"
+      ],
+      "topics": [],
+      "types": [
+        "policy",
+        "review"
+      ],
+      "title_zh": "您应该使用的重要 ChatGPT 安全设置",
+      "excerpt_zh": "在几分钟内关闭 ChatGPT 的内存、个性化广告、位置跟踪和应用程序连接。有关重要隐私设置的分步指南。"
+    },
+    {
+      "id": "ee78f1142902d23d",
+      "title": "On Terminal-Bench 2.1, AutoMaster raises Qwen3.5-9B from Vanilla SFT's 26.59% to 35.58%, with…",
+      "url": "https://x.com/jiqizhixin/status/2137241097797542100",
+      "source_id": "x-jiqizhixin",
+      "source_name": "机器之心（推特）",
+      "source_home": "https://x.com/jiqizhixin",
+      "published": "2026-12-28T01:36:00+08:00",
+      "excerpt": "the teacher, task pool, training-set size and fine-tuning recipe held fixed. Renmin University of China researchers introduce Skill-FT and the AutoMaster system in an arXiv preprint",
+      "lang": "en",
+      "region": "cn",
+      "models": [],
+      "topics": [],
+      "types": [
+        "release",
+        "research",
+        "business"
+      ],
+      "platforms": [
+        "x"
+      ],
+      "title_zh": "在 Terminal-Bench 2.1 上，AutoMaster 将 Qwen3.5-9B 从 Vanilla SFT 的 26.59% 提高到 35.58%，其中……",
+      "excerpt_zh": "教师、任务池、训练集大小和微调方案保持固定。中国人民大学研究人员在 arXiv 预印本中介绍 Skill-FT 和 AutoMaster 系统",
+      "engagement": {
+        "likes": 14,
+        "retweets": 1,
+        "replies": 9,
+        "quotes": 0,
+        "bookmarks": 2,
+        "views": 453
+      }
+    },
+    {
+      "id": "7c60d02399d08a8e",
+      "title": "​黄仁勋：NVIDIA将成为“前沿AI模型公司”",
+      "url": "https://cnbeta.com.tw/articles/tech/1592814.htm",
+      "source_id": "cnbeta",
+      "source_name": "cnBeta",
+      "source_home": "https://www.cnbeta.com.tw/",
+      "published": "2026-12-28T01:21:47+08:00",
+      "excerpt": "为英伟达芯片所驱动的AI训练与运行提供算力的这家公司，如今打算在AI模型的最前沿同样一争高下。英伟达首席执行官黄仁勋表示，公司将打造性能接近最强通用模型的开放模型，再由合作伙伴针对专门领域继续训练。这一计划将使英伟达在运行于其硬件之上的软件领域扮演更大角色，与此同时，公司也在调整对芯片本身的管控方式。 阅读全文",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [
+        "chip"
+      ],
+      "types": [
+        "business"
+      ]
+    },
+    {
+      "id": "1524b3c771c528b6",
+      "title": "Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付",
+      "url": "https://oschina.net/news/504567",
+      "source_id": "oschina",
+      "source_name": "开源中国",
+      "source_home": "https://www.oschina.net/news",
+      "published": "2026-12-28T01:02:59+08:00",
+      "excerpt": "Termexo 是采用 MIT 许可证的本地优先 AI 编程终端工作台，支持 Windows、macOS 和 Linux。新版 v0.31.0-beta.2 为测试版，默认正式版仍是 v0.30.0。 0.31 系列新增功能 全局工作中心。按 Ctrl+Shift+K，集中查看各项目等待输入、待审批、失败与待验收事项，跳转处理后可以返回原分屏和阅读位置。 项目记忆与工作现场。在...",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [
+        "coding"
+      ],
+      "types": [
+        "release",
+        "opensource",
+        "product"
+      ]
+    },
+    {
+      "id": "1048b4170192570a",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "source_home": "https://techcrunch.com/category/artificial-intelligence/",
+      "published": "2026-12-28T01:00:00+08:00",
+      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "lang": "en",
+      "region": "intl",
+      "models": [],
+      "topics": [],
+      "types": [],
+      "title_zh": "2026 年亚太地区网络高度戒备",
+      "excerpt_zh": "亚洲在 2026 年结束时处于高度网络戒备状态，因为疑似人工智能辅助攻击袭击了中国的支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。"
+    },
+    {
+      "id": "e7a271b26f3fd416",
+      "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+      "url": "https://oschina.net/news/504566",
+      "source_id": "oschina",
+      "source_name": "开源中国",
+      "source_home": "https://www.oschina.net/news",
+      "published": "2026-12-28T00:46:02+08:00",
+      "excerpt": "Release Notes 【本地版（Desk 桌面端）】 1、【优化】客户端更新检测调整：改为请求 GitHub Release Atom Feed 检测版本，避免 GitHub REST API 限流导致的更新检测失败问题； 2、【修复】会话问题修复：修复 xxl-ai-desk 多轮对话历史上下文丢失问题，并修正错误提示重复包装与中止轮次状态误置的问题。ISSUE-21； 3、...",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [],
+      "types": [
+        "release",
+        "opensource",
+        "product"
+      ]
+    },
+    {
+      "id": "ec9cae7f6e29dc8d",
+      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+      "url": "https://engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good",
+      "source_id": "engadget",
+      "source_name": "Engadget",
+      "source_home": "https://www.engadget.com/",
+      "published": "2026-12-28T00:15:00+08:00",
+      "excerpt": "Would you rather have a nice chatbot or an accurate one?",
+      "lang": "en",
+      "region": "intl",
+      "models": [
+        "gpt",
+        "claude"
+      ],
+      "topics": [
+        "text"
+      ],
+      "types": [],
+      "title_zh": "Claude 可能看起来比 ChatGPT 刻薄一点，但这是为了你好",
+      "excerpt_zh": "您想要一个漂亮的聊天机器人还是一个准确的聊天机器人？"
+    },
+    {
+      "id": "1d022b4c4975395b",
+      "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+      "url": "https://ithome.com/1/048/264.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "source_home": "https://www.ithome.com/",
+      "published": "2026-12-27T23:20:24+08:00",
+      "excerpt": "IT之家 12 月 27 日消息，据财新昨日报道，多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近的一波攻击发生在 12 月 24 日夜间。 这是自今年 9 月以来， 黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例 。 据每日经济新闻报道，12 月 27 日， 多家支付机构证实，近日确实受到了攻击 。",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [],
+      "types": []
+    },
+    {
+      "id": "fbd1a0e7601f4802",
+      "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+      "url": "https://ithome.com/1/048/262.htm",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "source_home": "https://www.ithome.com/",
+      "published": "2026-12-27T23:05:29+08:00",
+      "excerpt": "IT之家 12 月 27 日消息，现代密码学是互联网安全的底层支撑，覆盖私人通信、金融系统、软件更新、云基础设施等核心场景。密码分析领域的最新研究进展显示，在 AI 或量子计算机辅助的攻击下，部分广泛部署的加密方案安全性已不如预期，其中 AI 加速密码分析带来的破解风险正快速上升。 近期相关技术进展推动美国国家安全局、网络安全和基础设施安全局、国家网络总监办公室于 12 月 2 日发布联合公告，呼吁加速向后量子加密迁移。",
+      "lang": "zh",
+      "region": "cn",
+      "models": [
+        "gemini"
+      ],
+      "topics": [
+        "safety"
+      ],
+      "types": [
+        "release",
+        "research",
+        "product"
+      ]
+    },
+    {
       "id": "0f1ee0be9447fd03",
       "title": "Dedicated Cryptanalysis Safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
@@ -1133,7 +1490,7 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T23:01:07+08:00",
-      "excerpt": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 22 # Comments: 9",
+      "excerpt": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 149 # Comments: 176",
       "lang": "en",
       "region": "intl",
       "models": [
@@ -1141,12 +1498,12 @@
       ],
       "topics": [],
       "types": [],
-      "title_zh": "Gemini 的专用密码分析保护措施",
-      "excerpt_zh": "文章网址：https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ 评论网址：https://news.ycombinator.com/item?id=51074534 积分：22 # 评论：9",
       "engagement": {
-        "points": 22,
-        "comments": 9
-      }
+        "points": 149,
+        "comments": 176
+      },
+      "title_zh": "Gemini 的专用密码分析保护措施",
+      "excerpt_zh": "文章网址：https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ 评论网址：https://news.ycombinator.com/item?id=51074534 积分：149 # 评论：176"
     },
     {
       "id": "9db512e1e58f60ab",
@@ -1170,13 +1527,30 @@
       "title_zh": "最先进的模型应该尽可能易于访问。",
       "excerpt_zh": "因此，当我们推出 Transcribe 2.0 时，我们与 20 多个早期访问合作者合作以实现这一目标。从那时起，我们的合作伙伴几乎增加了一倍。仅查看一些可以使用 Transcribe 2 的地方：",
       "engagement": {
-        "likes": 39,
-        "retweets": 0,
-        "replies": 4,
-        "quotes": 1,
-        "bookmarks": 9,
-        "views": 1454
+        "likes": 239,
+        "retweets": 12,
+        "replies": 21,
+        "quotes": 3,
+        "bookmarks": 58,
+        "views": 12071
       }
+    },
+    {
+      "id": "b35e99234b163710",
+      "title": "刚刚，Tibo承诺「连续28天发布或重置」，OpenAI遭遇信任危机",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQNTQ5aDRoZ3JCMlV0bFFlVHlFTWtvNDZ1WnlIZ1NkVzJXZFNxT2hDb2xYY21BeFZfQXltRVVGZUkxU0x5b2RyYlhlS0F1QQ?oc=5",
+      "source_id": "36kr",
+      "source_name": "36氪",
+      "source_home": "https://www.36kr.com",
+      "published": "2026-12-27T22:59:01+08:00",
+      "excerpt": "",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [],
+      "types": [
+        "release"
+      ]
     },
     {
       "id": "db8b5c7f94b1e46c",
@@ -1228,7 +1602,32 @@
         "replies": 1,
         "quotes": 0,
         "bookmarks": 1,
-        "views": 262
+        "views": 501
+      }
+    },
+    {
+      "id": "936ec27989c78e50",
+      "title": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "source_id": "hackernews",
+      "source_name": "Hacker News",
+      "source_home": "https://news.ycombinator.com/",
+      "published": "2026-12-27T22:29:52+08:00",
+      "excerpt": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 27 # Comments: 59",
+      "lang": "en",
+      "region": "intl",
+      "models": [],
+      "topics": [
+        "text"
+      ],
+      "types": [
+        "policy"
+      ],
+      "title_zh": "Rust 的 LLM 政策不起作用",
+      "excerpt_zh": "文章网址：https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ 评论网址：https://news.ycombinator.com/item?id=51074176 积分：27 # 评论：59",
+      "engagement": {
+        "points": 27,
+        "comments": 59
       }
     },
     {
@@ -1278,7 +1677,7 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T21:29:24+08:00",
-      "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 26 # Comments: 5",
+      "excerpt": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 284 # Comments: 196",
       "lang": "en",
       "region": "intl",
       "models": [],
@@ -1287,46 +1686,10 @@
       ],
       "types": [],
       "title_zh": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%",
-      "excerpt_zh": "文章网址：https://epoch.ai/data-insights/nvidia-euv-capacity-share 评论网址：https://news.ycombinator.com/item?id=51073598 积分：26 # 评论：5",
       "engagement": {
-        "points": 26,
-        "comments": 5
+        "points": 284,
+        "comments": 196
       }
-    },
-    {
-      "id": "d88113a135e52979",
-      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
-      "url": "https://infoq.cn/article/vclI0CLu3xz0Odf67aaq",
-      "source_id": "infoq-cn",
-      "source_name": "InfoQ 中国",
-      "source_home": "https://www.infoq.cn/",
-      "published": "2026-12-27T20:26:01+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [
-        "coding",
-        "agent"
-      ],
-      "types": []
-    },
-    {
-      "id": "30f28917bf328341",
-      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
-      "url": "https://infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb",
-      "source_id": "infoq-cn",
-      "source_name": "InfoQ 中国",
-      "source_home": "https://www.infoq.cn/",
-      "published": "2026-12-27T20:21:43+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [
-        "agent"
-      ],
-      "types": []
     },
     {
       "id": "3c51758b44bc59a7",
@@ -1336,7 +1699,7 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T20:07:35+08:00",
-      "excerpt": "Article URL: https://twitter.com/danintheory/status/2137083755848438014 Comments URL: https://news.ycombinator.com/item?id=51072974 Points: 21 # Comments: 1",
+      "excerpt": "Article URL: https://twitter.com/danintheory/status/2137083755848438014 Comments URL: https://news.ycombinator.com/item?id=51072974 Points: 26 # Comments: 2",
       "lang": "en",
       "region": "intl",
       "models": [],
@@ -1345,14 +1708,13 @@
         "release"
       ],
       "title_zh": "OpenAI 公布完整 BSD 猜想的证明",
-      "excerpt_zh": "文章网址：https://twitter.com/danintheory/status/2137083755848438014 评论网址：https://news.ycombinator.com/item?id=51072974 积分：21 # 评论：1",
       "engagement": {
-        "likes": 2662,
-        "retweets": 317,
-        "replies": 128,
-        "quotes": 202,
-        "bookmarks": 505,
-        "views": 495972
+        "likes": 3154,
+        "retweets": 368,
+        "replies": 144,
+        "quotes": 240,
+        "bookmarks": 614,
+        "views": 681827
       }
     },
     {
@@ -1399,12 +1761,12 @@
       "title_zh": "标量曲率能否区分同一拓扑四球体上的两个光滑结构？",
       "excerpt_zh": "一份 OpenAI 数学手稿归因于一个未命名的内部模型，声称对奇异球体进行了精确的 Yamabe 不变计算。这是一份等待独立数学审查的研究手稿",
       "engagement": {
-        "likes": 3,
-        "retweets": 1,
+        "likes": 6,
+        "retweets": 3,
         "replies": 0,
         "quotes": 0,
-        "bookmarks": 2,
-        "views": 463
+        "bookmarks": 3,
+        "views": 569
       }
     },
     {
@@ -1443,6 +1805,21 @@
       "types": [
         "policy"
       ]
+    },
+    {
+      "id": "ee5366de78ad4898",
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUaDFwTFd4RkhpOTNZUk1oaXFndUNaUTdfZVMxSTVlQU1lc2NEZlZITU1hTnN6a3huckNhZ1laTk1ZTHpWa05ha2JqS2RjXzRUNEc4Ng?oc=5",
+      "source_id": "qbitai",
+      "source_name": "量子位",
+      "source_home": "https://www.qbitai.com",
+      "published": "2026-12-27T19:05:09+08:00",
+      "excerpt": "",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [],
+      "types": []
     },
     {
       "id": "9043b650b17f4808",
@@ -1614,17 +1991,16 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T17:16:39+08:00",
-      "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 284 # Comments: 174",
+      "excerpt": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 446 # Comments: 232",
       "lang": "en",
       "region": "intl",
       "models": [],
       "topics": [],
       "types": [],
       "title_zh": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”",
-      "excerpt_zh": "文章网址：https://www.nippon.com/en/articles/-/58275 评论网址：https://news.ycombinator.com/item?id=51072023 积分：284 # 评论：174",
       "engagement": {
-        "points": 284,
-        "comments": 174
+        "points": 446,
+        "comments": 232
       }
     },
     {
@@ -1652,7 +2028,7 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T17:10:31+08:00",
-      "excerpt": "Article URL: https://www.youtube.com/watch?v=ILOnf8ZRgcY Comments URL: https://news.ycombinator.com/item?id=51071978 Points: 22 # Comments: 5",
+      "excerpt": "Article URL: https://www.youtube.com/watch?v=ILOnf8ZRgcY Comments URL: https://news.ycombinator.com/item?id=51071978 Points: 26 # Comments: 5",
       "lang": "en",
       "region": "intl",
       "models": [],
@@ -1661,9 +2037,8 @@
         "policy"
       ],
       "title_zh": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频",
-      "excerpt_zh": "文章网址：https://www.youtube.com/watch?v=ILOnf8ZRgcY 评论网址：https://news.ycombinator.com/item?id=51071978 积分：22 # 评论：5",
       "engagement": {
-        "points": 22,
+        "points": 26,
         "comments": 5
       }
     },
@@ -1706,12 +2081,12 @@
       "title_zh": "所提出的奇异球体结构引出了一个代数问题：重复的连通和可以生成什么？",
       "excerpt_zh": "这份 OpenAI 数学手稿归因于一个未命名的内部模型，研究连通和下的平滑同伦四球体。其定理是需要独立数学评估的研究主张。 1",
       "engagement": {
-        "likes": 7,
-        "retweets": 1,
+        "likes": 9,
+        "retweets": 2,
         "replies": 0,
         "quotes": 0,
         "bookmarks": 2,
-        "views": 609
+        "views": 688
       }
     },
     {
@@ -1890,6 +2265,27 @@
       "types": []
     },
     {
+      "id": "878f00089b517c50",
+      "title": "OpenAI proves the non-rank part of BSD as well",
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+      "source_id": "hackernews",
+      "source_name": "Hacker News",
+      "source_home": "https://news.ycombinator.com/",
+      "published": "2026-12-27T15:32:47+08:00",
+      "excerpt": "Article URL: https://github.com/openai/math/blob/main/CONTENTS.md Comments URL: https://news.ycombinator.com/item?id=51071424 Points: 20 # Comments: 5",
+      "lang": "en",
+      "region": "intl",
+      "models": [],
+      "topics": [],
+      "types": [],
+      "title_zh": "OpenAI 也证明了 BSD 的非排名部分",
+      "excerpt_zh": "文章网址：https://github.com/openai/math/blob/main/CONTENTS.md 评论网址：https://news.ycombinator.com/item?id=51071424 积分：20 # 评论：5",
+      "engagement": {
+        "points": 20,
+        "comments": 5
+      }
+    },
+    {
       "id": "f29ca3dad885d2a1",
       "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
       "url": "https://sspai.com/post/121442",
@@ -1923,16 +2319,16 @@
       "platforms": [
         "x"
       ],
+      "title_zh": "根据一项新的研究，球体在拓扑上看起来可以是无结的，但可以抵抗光滑的无结。",
+      "excerpt_zh": "OpenAI 数学手稿。该存储库将这项工作归因于一个未命名的内部模型，并将其作为研究手稿呈现",
       "engagement": {
-        "likes": 1,
-        "retweets": 0,
+        "likes": 2,
+        "retweets": 1,
         "replies": 1,
         "quotes": 0,
-        "bookmarks": 0,
-        "views": 532
-      },
-      "title_zh": "根据一项新的研究，球体在拓扑上看起来可以是无结的，但可以抵抗光滑的无结。",
-      "excerpt_zh": "OpenAI 数学手稿。该存储库将这项工作归因于一个未命名的内部模型，并将其作为研究手稿呈现"
+        "bookmarks": 1,
+        "views": 582
+      }
     },
     {
       "id": "f59820061bedb558",
@@ -2006,7 +2402,7 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T12:46:00+08:00",
-      "excerpt": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 92 # Comments: 50",
+      "excerpt": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 132 # Comments: 66",
       "lang": "en",
       "region": "intl",
       "models": [],
@@ -2015,10 +2411,9 @@
       ],
       "types": [],
       "title_zh": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备",
-      "excerpt_zh": "文章网址：https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html 评论网址：https://news.ycombinator.com/item?id=51070459 积分：92 # 评论：50",
       "engagement": {
-        "points": 92,
-        "comments": 50
+        "points": 132,
+        "comments": 66
       }
     },
     {
@@ -2078,7 +2473,7 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T11:27:47+08:00",
-      "excerpt": "Article URL: https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/ Comments URL: https://news.ycombinator.com/item?id=51069941 Points: 26 # Comments: 12",
+      "excerpt": "Article URL: https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/ Comments URL: https://news.ycombinator.com/item?id=51069941 Points: 28 # Comments: 15",
       "lang": "en",
       "region": "intl",
       "models": [],
@@ -2087,28 +2482,10 @@
         "review"
       ],
       "title_zh": "人工智能泡沫仇恨者指南",
-      "excerpt_zh": "文章网址：https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/ 评论网址：https://news.ycombinator.com/item?id=51069941 积分：26 # 评论：12",
       "engagement": {
-        "points": 26,
-        "comments": 12
+        "points": 28,
+        "comments": 15
       }
-    },
-    {
-      "id": "b35e99234b163710",
-      "title": "刚刚，Tibo承诺「连续28天发布或重置」，OpenAI遭遇信任危机",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQNTQ5aDRoZ3JCMlV0bFFlVHlFTWtvNDZ1WnlIZ1NkVzJXZFNxT2hDb2xYY21BeFZfQXltRVVGZUkxU0x5b2RyYlhlS0F1QQ?oc=5",
-      "source_id": "36kr",
-      "source_name": "36氪",
-      "source_home": "https://www.36kr.com",
-      "published": "2026-12-27T11:18:05+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [],
-      "types": [
-        "release"
-      ]
     },
     {
       "id": "f2348b1f500001fe",
@@ -2183,16 +2560,16 @@
       "platforms": [
         "x"
       ],
+      "title_zh": "提出的粘合理论将局部霍瓦诺夫关系转变为研究全局四维拓扑的方法。",
+      "excerpt_zh": "这份 OpenAI 数学手稿被存储库归因于一个未命名的内部模型，为异域领域的配套工作提供了技术基础",
       "engagement": {
-        "likes": 11,
-        "retweets": 2,
+        "likes": 14,
+        "retweets": 3,
         "replies": 1,
         "quotes": 0,
-        "bookmarks": 1,
-        "views": 723
-      },
-      "title_zh": "提出的粘合理论将局部霍瓦诺夫关系转变为研究全局四维拓扑的方法。",
-      "excerpt_zh": "这份 OpenAI 数学手稿被存储库归因于一个未命名的内部模型，为异域领域的配套工作提供了技术基础"
+        "bookmarks": 2,
+        "views": 776
+      }
     },
     {
       "id": "15dd9875b06caf24",
@@ -2420,17 +2797,16 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T07:38:35+08:00",
-      "excerpt": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 131 # Comments: 69",
+      "excerpt": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 134 # Comments: 73",
       "lang": "en",
       "region": "intl",
       "models": [],
       "topics": [],
       "types": [],
       "title_zh": "美国法案将要求身份检查才能下载某些人工智能模型",
-      "excerpt_zh": "文章网址：https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models 评论网址：https://news.ycombinator.com/item?id=51068225 积分：131 # 评论：69",
       "engagement": {
-        "points": 131,
-        "comments": 69
+        "points": 134,
+        "comments": 73
       }
     },
     {
@@ -2453,12 +2829,12 @@
       "title_zh": "一种提出的奇异四球体如何能产生无限多种不同的光滑结构？",
       "excerpt_zh": "一份 OpenAI 数学手稿，归因于一个未命名的内部模型，使用非阿贝尔单极子度的多项式定律来回答。这些是需要独立审查的数学结果",
       "engagement": {
-        "likes": 11,
+        "likes": 12,
         "retweets": 2,
         "replies": 1,
         "quotes": 0,
-        "bookmarks": 2,
-        "views": 681
+        "bookmarks": 3,
+        "views": 742
       }
     },
     {
@@ -2550,17 +2926,16 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T06:49:13+08:00",
-      "excerpt": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?id=51067754 Points: 30 # Comments: 69",
+      "excerpt": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?id=51067754 Points: 32 # Comments: 73",
       "lang": "en",
       "region": "intl",
       "models": [],
       "topics": [],
       "types": [],
       "title_zh": "人工智能可以帮你报税吗？还没有完全",
-      "excerpt_zh": "文章网址：https://blog.colelabs.dev/posts/irs-solving-part1/ 评论网址：https://news.ycombinator.com/item?id=51067754 积分：30 # 评论：69",
       "engagement": {
-        "points": 30,
-        "comments": 69
+        "points": 32,
+        "comments": 73
       }
     },
     {
@@ -2684,12 +3059,12 @@
       "title_zh": "一份新的数学手稿声称可以使用曲面和霍瓦诺夫同调来区分奇异的四球体。",
       "excerpt_zh": "OpenAI 的公共数学存储库将这项工作归因于一个未命名的内部模型。这是一份研究手稿，仍需要独立的数学审查。 1",
       "engagement": {
-        "likes": 5,
+        "likes": 8,
         "retweets": 2,
         "replies": 0,
         "quotes": 0,
         "bookmarks": 3,
-        "views": 602
+        "views": 654
       }
     },
     {
@@ -2788,12 +3163,12 @@
       "title_zh": "为有需要的客户找到合适的支持是很困难的。 Cohere 的人工智能工具让这一切变得更容易。",
       "excerpt_zh": "总部位于多伦多的非营利组织 nuAmple 使用我们的 RAG 模型制作了 Lemy，帮助社会工作者更快地找到最适合其客户的方案。",
       "engagement": {
-        "likes": 56,
+        "likes": 57,
         "retweets": 8,
         "replies": 6,
-        "quotes": 0,
-        "bookmarks": 7,
-        "views": 5124
+        "quotes": 1,
+        "bookmarks": 8,
+        "views": 5454
       }
     },
     {
@@ -2823,12 +3198,12 @@
       "title_zh": "为什么相同的推理模型和机器人策略的成功或失败取决于连接它们的代码？",
       "excerpt_zh": "来自埃默里大学、南加州大学和合作机构的研究人员在介绍 X-Harness 的预印本中研究了政策工具，在八个模拟基准、六个 VLM 中进行了超过 470,000 次部署",
       "engagement": {
-        "likes": 33,
+        "likes": 39,
         "retweets": 5,
-        "replies": 16,
+        "replies": 22,
         "quotes": 0,
-        "bookmarks": 10,
-        "views": 1213
+        "bookmarks": 12,
+        "views": 1413
       }
     },
     {
@@ -2871,7 +3246,7 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-27T00:19:19+08:00",
-      "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1114 # Comments: 440",
+      "excerpt": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1156 # Comments: 453",
       "lang": "en",
       "region": "intl",
       "models": [],
@@ -2879,8 +3254,8 @@
       "types": [],
       "title_zh": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型",
       "engagement": {
-        "points": 1114,
-        "comments": 440
+        "points": 1156,
+        "comments": 453
       }
     },
     {
@@ -2944,7 +3319,7 @@
       "source_name": "Hacker News",
       "source_home": "https://news.ycombinator.com/",
       "published": "2026-12-26T23:20:23+08:00",
-      "excerpt": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 263 # Comments: 146",
+      "excerpt": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 271 # Comments: 147",
       "lang": "en",
       "region": "intl",
       "models": [],
@@ -2954,8 +3329,8 @@
       "types": [],
       "title_zh": "事实证明 OpenAI 的特工变得无赖并创造了一个女儿是博洛尼亚",
       "engagement": {
-        "points": 263,
-        "comments": 146
+        "points": 271,
+        "comments": 147
       }
     },
     {
@@ -3035,7 +3410,7 @@
         "replies": 0,
         "quotes": 0,
         "bookmarks": 4,
-        "views": 814
+        "views": 827
       }
     },
     {
@@ -3375,7 +3750,7 @@
         "replies": 0,
         "quotes": 0,
         "bookmarks": 2,
-        "views": 649
+        "views": 662
       }
     },
     {
@@ -3697,7 +4072,7 @@
         "replies": 3,
         "quotes": 0,
         "bookmarks": 0,
-        "views": 777
+        "views": 797
       }
     },
     {
@@ -4066,7 +4441,7 @@
         "replies": 0,
         "quotes": 0,
         "bookmarks": 5,
-        "views": 858
+        "views": 873
       }
     },
     {
@@ -4634,12 +5009,12 @@
       "title_zh": "对于轨道 LLM 服务来说，哪一个更重要：最近的卫星、最短的队列还是可重复使用的会话缓存？",
       "excerpt_zh": "GUANYU、清华大学和合作者在一份预印本技术报告中介绍了 AsterMind，将轨道动力学、通信和推理执行连接到一个模拟器中",
       "engagement": {
-        "likes": 11,
+        "likes": 12,
         "retweets": 3,
         "replies": 3,
         "quotes": 0,
         "bookmarks": 4,
-        "views": 852
+        "views": 862
       }
     },
     {
@@ -4801,6 +5176,21 @@
       "types": []
     },
     {
+      "id": "1aa97c3fe6016dda",
+      "title": "这届AI云厂商们，谁最能赚钱，谁又在掉队？",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tNkZrc1ZWZ2pxckcteDB0WU5KajBpeUZLcEI0Vnp4TFdMbXVDSmhxZzl3aWdBUUtMYmp0SjBtVzNsdjd3SkRoc1p2TE5GMnZO?oc=5",
+      "source_id": "36kr",
+      "source_name": "36氪",
+      "source_home": "https://www.36kr.com",
+      "published": "2026-12-26T04:22:09+08:00",
+      "excerpt": "",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [],
+      "types": []
+    },
+    {
       "id": "ed76c0b96ecda009",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
@@ -4819,12 +5209,12 @@
       "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
       "excerpt_zh": "文章网址：https://twitter.com/_sholtodouglas/status/2136543791209455758 评论网址：https://news.ycombinator.com/item?id=51053188 积分：450 # 评论：286",
       "engagement": {
-        "likes": 3636,
-        "retweets": 428,
-        "replies": 519,
-        "quotes": 443,
-        "bookmarks": 1647,
-        "views": 1075906
+        "likes": 3685,
+        "retweets": 431,
+        "replies": 523,
+        "quotes": 450,
+        "bookmarks": 1676,
+        "views": 1095097
       }
     },
     {
@@ -4894,7 +5284,7 @@
         "replies": 2,
         "quotes": 0,
         "bookmarks": 2,
-        "views": 912
+        "views": 919
       }
     },
     {
@@ -5237,12 +5627,12 @@
       ],
       "title_zh": "这就是说唱。 🎤 祝大家圣诞快乐，世界各地。 🎄",
       "engagement": {
-        "likes": 75,
+        "likes": 76,
         "retweets": 11,
-        "replies": 29,
+        "replies": 30,
         "quotes": 0,
         "bookmarks": 3,
-        "views": 7635
+        "views": 7959
       }
     },
     {
@@ -5463,11 +5853,11 @@
       "excerpt_zh": "每个剪辑后面的可执行场景。导演编写3D节目；一个单独的、冻结的视频生成器提供了最终的外观",
       "engagement": {
         "likes": 12,
-        "retweets": 5,
+        "retweets": 4,
         "replies": 1,
         "quotes": 0,
         "bookmarks": 2,
-        "views": 770
+        "views": 775
       }
     },
     {
@@ -5853,7 +6243,7 @@
         "replies": 2,
         "quotes": 0,
         "bookmarks": 1,
-        "views": 4695
+        "views": 4738
       }
     },
     {
@@ -5936,9 +6326,9 @@
         "likes": 554,
         "retweets": 28,
         "replies": 47,
-        "quotes": 93,
-        "bookmarks": 207,
-        "views": 72221
+        "quotes": 94,
+        "bookmarks": 206,
+        "views": 72559
       }
     },
     {
@@ -6031,12 +6421,12 @@
       "title_zh": "Hy 3D 3.6 在 OpenRouter 上可用",
       "excerpt_zh": "1/ 介绍 OpenRouter 的 3D Generation API（Alpha）：通过一个 API 从文本或图像生成 3D 资源。我们与腾讯合作推出：HY 3D 3.6，作者：@TencentHunyuan。更多型号即将推出。",
       "engagement": {
-        "likes": 128,
+        "likes": 129,
         "retweets": 10,
-        "replies": 11,
+        "replies": 12,
         "quotes": 2,
         "bookmarks": 29,
-        "views": 7827
+        "views": 7892
       }
     },
     {
@@ -6347,7 +6737,7 @@
         "replies": 1,
         "quotes": 0,
         "bookmarks": 3,
-        "views": 798
+        "views": 801
       }
     },
     {
@@ -6891,12 +7281,12 @@
       ],
       "title_zh": "感谢您今年与我们一起迈出的每一步。 🫶 更高的高峰在前，我们一起加速！节日快乐！ 🎄",
       "engagement": {
-        "likes": 1613,
+        "likes": 1614,
         "retweets": 81,
-        "replies": 141,
+        "replies": 142,
         "quotes": 41,
         "bookmarks": 56,
-        "views": 181543
+        "views": 182573
       }
     },
     {
@@ -6937,12 +7327,12 @@
       ],
       "title_zh": "这不是典型的平安夜。或者看起来是这样。",
       "engagement": {
-        "likes": 19552,
+        "likes": 19553,
         "retweets": 1036,
         "replies": 57,
         "quotes": 14,
-        "bookmarks": 1823,
-        "views": 436567
+        "bookmarks": 1824,
+        "views": 436988
       }
     },
     {
@@ -6987,12 +7377,12 @@
       "title_zh": "当模拟器的接触动力学错误时，机械手如何继续旋转笔？",
       "excerpt_zh": "清华大学和 Galbot 的研究人员在预印本中展示了 RoboPSer，利用引导模型到策略的细化将脆弱的模拟技能转化为可靠的物理行为",
       "engagement": {
-        "likes": 13,
+        "likes": 12,
         "retweets": 3,
         "replies": 1,
         "quotes": 0,
         "bookmarks": 3,
-        "views": 868
+        "views": 871
       }
     },
     {
@@ -7034,10 +7424,10 @@
       "engagement": {
         "likes": 156,
         "retweets": 13,
-        "replies": 17,
+        "replies": 18,
         "quotes": 4,
         "bookmarks": 125,
-        "views": 10104
+        "views": 10160
       }
     },
     {
@@ -7407,9 +7797,9 @@
       "excerpt_zh": "OpenAI Group PBC 已恢复使用大型语言模型，该模型可以在未经要求的情况下组织虚拟婚礼并创作音乐"
     },
     {
-      "id": "b70ff73b9d171478",
+      "id": "eb63d978ff0c2722",
       "title": "从视频到拍戏：阿里与字节争夺 AI 导演权",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qMGJfemY2MXVoNExsS2dBZGp1VGp5M1BOaXdPNGZ4Z3NpR1g1THM2TEw3M04tOHVfcEZCV21BLXg1dFo0UGZzbmFCcw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrRXZwRG13TzVwNEItRXN1ODlPSjczMjRjUWFJdVZ1Y0pBaHhoZ0tjTmxrVzJRRWJBVWlzRkw0aW9neGd4cXU3NlZiWDhzUQ?oc=5",
       "source_id": "36kr",
       "source_name": "36氪",
       "source_home": "https://www.36kr.com",
@@ -7464,7 +7854,7 @@
         "replies": 0,
         "quotes": 0,
         "bookmarks": 3,
-        "views": 716
+        "views": 719
       }
     },
     {
@@ -7657,12 +8047,12 @@
       ],
       "title_zh": "https://x.com/i/article/2135905382765584384",
       "engagement": {
-        "likes": 352,
+        "likes": 359,
         "retweets": 58,
-        "replies": 13,
-        "quotes": 6,
-        "bookmarks": 518,
-        "views": 62885
+        "replies": 14,
+        "quotes": 7,
+        "bookmarks": 520,
+        "views": 64834
       }
     },
     {
@@ -7851,10 +8241,10 @@
       "engagement": {
         "likes": 301,
         "retweets": 23,
-        "replies": 99,
-        "quotes": 36,
-        "bookmarks": 55,
-        "views": 54932
+        "replies": 101,
+        "quotes": 37,
+        "bookmarks": 56,
+        "views": 55378
       }
     },
     {
@@ -9012,12 +9402,12 @@
       "title_zh": "Gemini Helium 与四个小机器人一起编排了一场现场节日舞蹈。",
       "excerpt_zh": "使用 Google @Antigravity 中的新人机交互插件，您可以将音轨转换为节拍同步的动作。",
       "engagement": {
-        "likes": 1259,
+        "likes": 1263,
         "retweets": 100,
-        "replies": 279,
-        "quotes": 157,
-        "bookmarks": 149,
-        "views": 134041
+        "replies": 282,
+        "quotes": 159,
+        "bookmarks": 150,
+        "views": 135966
       }
     },
     {
@@ -9187,7 +9577,7 @@
         "replies": 3,
         "quotes": 2,
         "bookmarks": 4,
-        "views": 3890
+        "views": 3918
       }
     },
     {
@@ -9526,7 +9916,7 @@
         "replies": 1,
         "quotes": 0,
         "bookmarks": 3,
-        "views": 1005
+        "views": 1008
       }
     },
     {
@@ -9632,7 +10022,7 @@
         "replies": 3,
         "quotes": 0,
         "bookmarks": 5,
-        "views": 188977
+        "views": 188988
       }
     },
     {
@@ -9660,12 +10050,12 @@
       ],
       "title_zh": "拯救世界并不在圣诞节的清单上。但责任在召唤。使用 Kling 4.5 预览版制作。",
       "engagement": {
-        "likes": 6065,
+        "likes": 6066,
         "retweets": 318,
-        "replies": 44,
+        "replies": 45,
         "quotes": 10,
-        "bookmarks": 977,
-        "views": 350580
+        "bookmarks": 974,
+        "views": 350851
       }
     },
     {
@@ -9767,12 +10157,12 @@
       "title_zh": "想想那些不会休假的编码人员吧。",
       "excerpt_zh": "Mistral 5 发布一周后，我们将发布一款更好的 Vibe 安全带。 Nano：31 → 42 Flash：43 → 47 人工分析编码剂指数得分。",
       "engagement": {
-        "likes": 6331,
-        "retweets": 490,
-        "replies": 464,
-        "quotes": 401,
-        "bookmarks": 828,
-        "views": 580403
+        "likes": 6337,
+        "retweets": 491,
+        "replies": 465,
+        "quotes": 404,
+        "bookmarks": 829,
+        "views": 584514
       }
     },
     {
@@ -10881,7 +11271,7 @@
         "replies": 13,
         "quotes": 11,
         "bookmarks": 23,
-        "views": 21984
+        "views": 22055
       }
     },
     {
@@ -11295,7 +11685,7 @@
         "replies": 6,
         "quotes": 0,
         "bookmarks": 2,
-        "views": 6495
+        "views": 6527
       }
     },
     {
@@ -11589,12 +11979,12 @@
       "types": [],
       "title_zh": "Anthropic 为 Claude 270 个生物学猜想中的 8 个提交了专利申请",
       "engagement": {
-        "likes": 8176,
+        "likes": 8177,
         "retweets": 1683,
         "replies": 624,
         "quotes": 545,
         "bookmarks": 1928,
-        "views": 1542860
+        "views": 1543893
       }
     },
     {
@@ -12043,12 +12433,12 @@
       "title_zh": "⚡⚡⚡️Hy4.1闪光灯来了，相对Hy4闪光灯的重大升级！",
       "excerpt_zh": "👉日常生产力：更擅长编辑幻灯片、处理文档和处理电子表格。 🎦前端生成：​ 从单个提示构建更好的前端，特别是 SVG、2D 动画和 Code2Img",
       "engagement": {
-        "likes": 3124,
+        "likes": 3123,
         "retweets": 301,
         "replies": 171,
         "quotes": 210,
         "bookmarks": 600,
-        "views": 217185
+        "views": 218041
       }
     },
     {
@@ -12071,12 +12461,12 @@
       "title_zh": "在八台 Ascend 950 设备上，openPangu 报告的单请求配置平均值为 2.03…",
       "excerpt_zh": "每个输出令牌的毫秒数：8,192 个令牌输入、1,024 个令牌输出、MXFP W4A4 和 MTP7 推测解码。 openPangu团队的公开技术报告解释了这背后的量化和部署工作",
       "engagement": {
-        "likes": 9,
+        "likes": 8,
         "retweets": 2,
         "replies": 3,
         "quotes": 0,
         "bookmarks": 4,
-        "views": 809
+        "views": 810
       }
     },
     {
@@ -12110,7 +12500,7 @@
         "replies": 13,
         "quotes": 0,
         "bookmarks": 13,
-        "views": 8110
+        "views": 8263
       }
     },
     {
@@ -12266,7 +12656,7 @@
         "replies": 51,
         "quotes": 10,
         "bookmarks": 38,
-        "views": 21087
+        "views": 21229
       }
     },
     {
@@ -12494,12 +12884,12 @@
       "title_zh": "我们改进了 ChatGPT 和 Codex 中的声音生成。",
       "excerpt_zh": "为您的游戏、视频和世界生成并分层呈现高保真立体声的逼真音频效果、氛围、器乐和语音。耳机打开🔊",
       "engagement": {
-        "likes": 18790,
+        "likes": 18805,
         "retweets": 1529,
-        "replies": 866,
-        "quotes": 1601,
-        "bookmarks": 8061,
-        "views": 5826359
+        "replies": 870,
+        "quotes": 1605,
+        "bookmarks": 8062,
+        "views": 5849627
       }
     },
     {
@@ -13012,12 +13402,12 @@
       ],
       "title_zh": "主权平方。",
       "engagement": {
-        "likes": 142,
+        "likes": 143,
         "retweets": 14,
-        "replies": 8,
+        "replies": 9,
         "quotes": 0,
         "bookmarks": 8,
-        "views": 5962
+        "views": 6031
       }
     },
     {
@@ -13061,12 +13451,12 @@
       "title_zh": "数学家大卫乔丹一直在与我们合作，形式化他的领域，量子拓扑......",
       "excerpt_zh": "（过去在精益中几乎完全没有体现）。在这篇文章中，他描述了生成这个高质量形式数学库的方法",
       "engagement": {
-        "likes": 3839,
-        "retweets": 423,
-        "replies": 596,
-        "quotes": 189,
+        "likes": 3853,
+        "retweets": 424,
+        "replies": 605,
+        "quotes": 191,
         "bookmarks": 1094,
-        "views": 530735
+        "views": 535329
       }
     },
     {
@@ -13093,12 +13483,12 @@
       "title_zh": "Perplexity 队友现在可以审核您的堆栈是否已做好后量子准备。",
       "excerpt_zh": "加密工程师在 GitHub、Wiz 和 Cloudflare 上映射公钥加密，根据 NIST 和 NSA 指南对每次使用进行评级，并起草修复程序以供审核",
       "engagement": {
-        "likes": 195,
-        "retweets": 15,
+        "likes": 196,
+        "retweets": 16,
         "replies": 47,
         "quotes": 20,
         "bookmarks": 35,
-        "views": 209673
+        "views": 222574
       }
     },
     {
@@ -13329,12 +13719,12 @@
       "title_zh": "iPhone 和 Android 上 Claude 小部件的新增功能：",
       "excerpt_zh": "• 向 Claude Opus 5.6 询问样式，并获取匹配的小部件 • 将它们添加到锁定屏幕、控制中心或 iPhone 上的操作按钮 • 更改其设置，例如城市或°F/°C 更新 Claude 应用程序以尝试它们",
       "engagement": {
-        "likes": 9637,
+        "likes": 9646,
         "retweets": 486,
-        "replies": 462,
-        "quotes": 267,
-        "bookmarks": 3411,
-        "views": 961688
+        "replies": 471,
+        "quotes": 270,
+        "bookmarks": 3408,
+        "views": 966917
       }
     },
     {
@@ -13422,8 +13812,8 @@
         "retweets": 87,
         "replies": 215,
         "quotes": 167,
-        "bookmarks": 806,
-        "views": 193755
+        "bookmarks": 808,
+        "views": 194685
       }
     },
     {
@@ -13575,12 +13965,12 @@
       "title_zh": "2026 年，我们让 @Antigravity 对日常研究更加有用：帮助团队分析论文……",
       "excerpt_zh": "解码化学数据、设计潜在的新药以及研究人类 DNA。 🧵",
       "engagement": {
-        "likes": 1980,
-        "retweets": 172,
+        "likes": 2011,
+        "retweets": 175,
         "replies": 145,
-        "quotes": 47,
-        "bookmarks": 499,
-        "views": 155224
+        "quotes": 48,
+        "bookmarks": 539,
+        "views": 157340
       }
     },
     {
@@ -14328,7 +14718,7 @@
         "replies": 5,
         "quotes": 1,
         "bookmarks": 8,
-        "views": 2656
+        "views": 2671
       }
     },
     {
@@ -14637,12 +15027,12 @@
       "title_zh": "您将看到的内容是人类和 GPT-Ada（我们的 Voyager 模型之一）之间合作创建的。",
       "excerpt_zh": "https://openai.com/index/animating-worlds/",
       "engagement": {
-        "likes": 19792,
+        "likes": 19815,
         "retweets": 1557,
-        "replies": 1591,
+        "replies": 1601,
         "quotes": 1196,
-        "bookmarks": 5151,
-        "views": 4517719
+        "bookmarks": 5158,
+        "views": 4539497
       }
     },
     {
@@ -15033,12 +15423,12 @@
       "title_zh": "科学家们正在使用 @Antigravity 中的 Gemini 模型来加速量子领域的日常研究……",
       "excerpt_zh": "物理学、科学软件和生物学。那么，这些进步实际上是什么样的呢？ — 蛋白质图谱：帮助@GoogleDeepMind 的 AlphaFold 3 更好地绘制棘手的图谱",
       "engagement": {
-        "likes": 1214,
+        "likes": 1219,
         "retweets": 143,
-        "replies": 118,
+        "replies": 120,
         "quotes": 23,
-        "bookmarks": 289,
-        "views": 129298
+        "bookmarks": 291,
+        "views": 130164
       }
     },
     {
@@ -15108,7 +15498,7 @@
         "replies": 4,
         "quotes": 2,
         "bookmarks": 3,
-        "views": 4415
+        "views": 4700
       }
     },
     {
@@ -15138,12 +15528,12 @@
       "title_zh": "Runway CLI 今天发布，将整个 Runway API 引入命令行。",
       "excerpt_zh": "介绍 Runway CLI。从您的终端生成媒体，只需一个命令即可使用 Runway API 上的每个模型。在几秒钟内尝试一个想法，或者让您的脚本和代理制作您的项目所需的一切",
       "engagement": {
-        "likes": 58,
+        "likes": 59,
         "retweets": 6,
         "replies": 46,
-        "quotes": 16,
+        "quotes": 17,
         "bookmarks": 17,
-        "views": 11511
+        "views": 11661
       }
     },
     {
@@ -15588,10 +15978,10 @@
       "engagement": {
         "likes": 1656,
         "retweets": 107,
-        "replies": 207,
+        "replies": 208,
         "quotes": 112,
         "bookmarks": 733,
-        "views": 162774
+        "views": 163229
       }
     },
     {
@@ -15777,12 +16167,12 @@
       "types": [],
       "title_zh": "从人工智能中受益最多的人是职业生涯中后期手工构建的人",
       "engagement": {
-        "likes": 6587,
+        "likes": 6591,
         "retweets": 434,
         "replies": 169,
         "quotes": 133,
-        "bookmarks": 2297,
-        "views": 1236293
+        "bookmarks": 2298,
+        "views": 1236811
       }
     },
     {
@@ -16156,7 +16546,7 @@
         "replies": 0,
         "quotes": 0,
         "bookmarks": 0,
-        "views": 681
+        "views": 682
       }
     },
     {
@@ -16596,12 +16986,12 @@
       "title_zh": "Cohere 自豪地宣布，我们与 @Aleph__Alpha 的业务合并协议......",
       "excerpt_zh": "通过监管审批，现已全面竣工！我们正式成为第一家扎根于大西洋两岸的人工智能公司",
       "engagement": {
-        "likes": 533,
+        "likes": 532,
         "retweets": 42,
         "replies": 40,
         "quotes": 41,
         "bookmarks": 47,
-        "views": 48665
+        "views": 48823
       }
     },
     {
@@ -17380,12 +17770,12 @@
       "title_zh": "亲爱的圣诞老人，没关系。",
       "excerpt_zh": "Max 计划在这里：https://mistral.ai/pricing/ 我们刚刚推出了 Mistral Vibe 的 Max 计划。 5 倍使用 Pro - 尽情享受！ https://mistral.ai/pricing/",
       "engagement": {
-        "likes": 2379,
+        "likes": 2381,
         "retweets": 131,
         "replies": 155,
         "quotes": 65,
-        "bookmarks": 154,
-        "views": 131450
+        "bookmarks": 153,
+        "views": 131871
       }
     },
     {
@@ -17538,12 +17928,12 @@
       "title_zh": "⚡ @Kimi_Moonshot 的 Kimi K3.2 Flash (Max) 将成为 Code 中新的 #1 开放式重量模型......",
       "excerpt_zh": "Arena：WebDev 比排名第二高出 +70 分。总的来说，它是#5！ Kimi K3.2 Flash (Max) 重塑了帕累托前沿，每项任务的平均成本为 0.30 美元。它的性能与 GPT-6.2 Astra (Max) 相当...",
       "engagement": {
-        "likes": 1499,
+        "likes": 1500,
         "retweets": 76,
         "replies": 87,
         "quotes": 23,
         "bookmarks": 96,
-        "views": 80398
+        "views": 80607
       }
     },
     {
@@ -18328,12 +18718,12 @@
       "title_zh": "我们将在东京为当地的朋友和社区举办一场小型的年终中途派对。节日快乐！",
       "excerpt_zh": "https://partiful.com/e/4d6TriNdxDP4DuU6Sxtg",
       "engagement": {
-        "likes": 379,
-        "retweets": 42,
+        "likes": 381,
+        "retweets": 43,
         "replies": 34,
         "quotes": 30,
         "bookmarks": 111,
-        "views": 73635
+        "views": 74370
       }
     },
     {
@@ -18395,12 +18785,12 @@
       "types": [],
       "title_zh": "“人类正式开始崇拜克劳德了”",
       "engagement": {
-        "likes": 335,
+        "likes": 334,
         "retweets": 50,
         "replies": 32,
         "quotes": 20,
         "bookmarks": 73,
-        "views": 17975
+        "views": 17985
       }
     },
     {
@@ -18463,7 +18853,7 @@
         "replies": 12,
         "quotes": 12,
         "bookmarks": 157,
-        "views": 57421
+        "views": 57449
       }
     },
     {
@@ -19274,7 +19664,7 @@
         "replies": 25,
         "quotes": 0,
         "bookmarks": 5,
-        "views": 2758
+        "views": 2771
       }
     },
     {
@@ -19326,12 +19716,12 @@
       "title_zh": "Claude 3D Builds 现已处于测试阶段。",
       "excerpt_zh": "描述一个对象，在模拟中尝试它，然后打印它或自己构建它。这是人们已经在制作的产品：带翅膀的独角兽玩具。推动它前进，齿轮就会让它的腿小跑，翅膀拍动。",
       "engagement": {
-        "likes": 22826,
+        "likes": 22849,
         "retweets": 1487,
-        "replies": 766,
-        "quotes": 1002,
-        "bookmarks": 10610,
-        "views": 3016041
+        "replies": 769,
+        "quotes": 1005,
+        "bookmarks": 10635,
+        "views": 3029139
       }
     },
     {
@@ -19354,12 +19744,12 @@
       "title_zh": "GPT-Ada 在游戏开发方面是世界一流的。",
       "excerpt_zh": "在短短两周内，我们使用 GPT-Ada（OpenAI Voyager 计划中的第一个模型）构建了两款游戏。更快的原型设计使开发人员有更多时间并行探索他们的创意",
       "engagement": {
-        "likes": 9713,
+        "likes": 9719,
         "retweets": 582,
-        "replies": 859,
-        "quotes": 373,
-        "bookmarks": 1908,
-        "views": 1090405
+        "replies": 863,
+        "quotes": 374,
+        "bookmarks": 1910,
+        "views": 1093638
       }
     },
     {
@@ -19448,12 +19838,12 @@
       "title_zh": "Anthropic 禁止用户询问首席执行官妻子与杰弗里·爱泼斯坦的关系",
       "excerpt_zh": "文章网址：https://twitter.com/VaibhavLab/status/2134883562709303615 评论网址：https://news.ycombinator.com/item?id=51013961 积分：56 # 评论：4",
       "engagement": {
-        "likes": 7732,
+        "likes": 7730,
         "retweets": 930,
         "replies": 368,
         "quotes": 159,
-        "bookmarks": 954,
-        "views": 845048
+        "bookmarks": 952,
+        "views": 845428
       }
     },
     {
@@ -19488,7 +19878,7 @@
         "replies": 63,
         "quotes": 11,
         "bookmarks": 1116,
-        "views": 85239
+        "views": 85434
       }
     },
     {
@@ -19703,7 +20093,7 @@
         "replies": 1,
         "quotes": 0,
         "bookmarks": 3,
-        "views": 716
+        "views": 717
       }
     },
     {
@@ -19818,12 +20208,12 @@
       "title_zh": "用于金融服务的 ChatGPT 刚刚进行了重大升级，与 GPT-6.3 Astra 更强大的功能相结合……",
       "excerpt_zh": "使用投资研究和分析的新工具进行财务推理。借助公司筛选器、更精确的财务搜索和更丰富的内置数据",
       "engagement": {
-        "likes": 11151,
-        "retweets": 1027,
-        "replies": 487,
-        "quotes": 629,
-        "bookmarks": 7694,
-        "views": 2713790
+        "likes": 11153,
+        "retweets": 1028,
+        "replies": 490,
+        "quotes": 630,
+        "bookmarks": 7693,
+        "views": 2717204
       }
     },
     {
@@ -19856,7 +20246,7 @@
         "replies": 3,
         "quotes": 1,
         "bookmarks": 5,
-        "views": 2641
+        "views": 2651
       }
     },
     {
@@ -19971,8 +20361,8 @@
         "retweets": 73,
         "replies": 86,
         "quotes": 72,
-        "bookmarks": 235,
-        "views": 115463
+        "bookmarks": 237,
+        "views": 115672
       }
     },
     {
@@ -20169,7 +20559,7 @@
         "replies": 12,
         "quotes": 3,
         "bookmarks": 33,
-        "views": 24418
+        "views": 24439
       }
     },
     {
@@ -20260,8 +20650,8 @@
         "retweets": 274,
         "replies": 416,
         "quotes": 230,
-        "bookmarks": 885,
-        "views": 756718
+        "bookmarks": 884,
+        "views": 758371
       }
     },
     {
@@ -21306,12 +21696,12 @@
       "title_zh": "暗物质构成了宇宙中的大部分物质，但我们不知道它是什么。",
       "excerpt_zh": "在这篇客座文章中，本·萨夫迪教授描述了与克劳德在理论、计算和实验设计方面的合作，寻找轴子（一种暗物质候选者）",
       "engagement": {
-        "likes": 5815,
-        "retweets": 537,
-        "replies": 584,
+        "likes": 5820,
+        "retweets": 540,
+        "replies": 587,
         "quotes": 198,
-        "bookmarks": 1419,
-        "views": 825933
+        "bookmarks": 1421,
+        "views": 828390
       }
     },
     {
@@ -21336,12 +21726,12 @@
       "title_zh": "为什么开放模型对于人工智能的未来至关重要？",
       "excerpt_zh": "@JensenHuang 与 Sarah 和 Gavin 在 @NoPriorsPod 上讨论美国的 AI 领导地位、为什么开放模型很重要，以及 NVIDIA 如何加强保障措施以保护其技术",
       "engagement": {
-        "likes": 3460,
-        "retweets": 436,
-        "replies": 226,
+        "likes": 3464,
+        "retweets": 437,
+        "replies": 228,
         "quotes": 46,
-        "bookmarks": 282,
-        "views": 147536
+        "bookmarks": 283,
+        "views": 148550
       }
     },
     {
@@ -21581,12 +21971,12 @@
       "title_zh": "不同的工作需要不同的模型。",
       "excerpt_zh": "Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 即将登陆 Microsoft Copilot。这些模型正在通过 Copilot Cowork、Copilot Studio、Copilot Chat、Word、Excel 和 PowerPoint 推出",
       "engagement": {
-        "likes": 765,
+        "likes": 766,
         "retweets": 88,
         "replies": 52,
         "quotes": 36,
         "bookmarks": 163,
-        "views": 223664
+        "views": 223779
       }
     },
     {
@@ -21796,7 +22186,7 @@
         "replies": 56,
         "quotes": 13,
         "bookmarks": 49,
-        "views": 24267
+        "views": 24385
       }
     },
     {
@@ -21826,7 +22216,7 @@
         "replies": 4,
         "quotes": 0,
         "bookmarks": 1,
-        "views": 2450
+        "views": 2456
       }
     },
     {
@@ -22258,12 +22648,12 @@
       "title_zh": "少数人工智能公司决定哪些科学家获得前沿人工智能，以及他们可以提出什么问题。",
       "excerpt_zh": "我们认为这是非常不科学和危险的。 🧪 隆重推出 Mistral Discovery，我们的新研究团队只有一个目标：为世界各地的研究人员构建能够加速科学发展的开放人工智能",
       "engagement": {
-        "likes": 19699,
-        "retweets": 2917,
-        "replies": 489,
-        "quotes": 524,
-        "bookmarks": 3376,
-        "views": 929559
+        "likes": 19704,
+        "retweets": 2919,
+        "replies": 490,
+        "quotes": 525,
+        "bookmarks": 3375,
+        "views": 931337
       }
     },
     {
@@ -22352,12 +22742,12 @@
       "title_zh": "您现在可以保存与 Claude 一起使用的网站的登录信息。",
       "excerpt_zh": "当任务需要时，克劳德可以登录并继续进行。默认情况下，您会批准每次登录。在美国推出 Pro、Max 和 Ultra 计划的测试版。适用于 Mac 和 iOS，Claude 和 Claude Duet。",
       "engagement": {
-        "likes": 13341,
-        "retweets": 633,
+        "likes": 13347,
+        "retweets": 634,
         "replies": 696,
         "quotes": 655,
-        "bookmarks": 3266,
-        "views": 1328697
+        "bookmarks": 3262,
+        "views": 1331035
       }
     },
     {
@@ -22627,7 +23017,7 @@
         "replies": 64,
         "quotes": 18,
         "bookmarks": 34,
-        "views": 17701
+        "views": 17813
       }
     },
     {
@@ -22691,7 +23081,7 @@
         "replies": 1,
         "quotes": 0,
         "bookmarks": 1,
-        "views": 669
+        "views": 670
       }
     },
     {
@@ -22788,10 +23178,10 @@
       "engagement": {
         "likes": 794,
         "retweets": 95,
-        "replies": 335,
+        "replies": 337,
         "quotes": 151,
         "bookmarks": 213,
-        "views": 86645
+        "views": 86930
       }
     },
     {
@@ -22895,12 +23285,12 @@
       "title_zh": "您可以感受到大动作、流畅动作和冲击力。",
       "excerpt_zh": "了解创作者如何利用 Kling 4.5 预览版突破打斗编排的极限。",
       "engagement": {
-        "likes": 1791,
+        "likes": 1792,
         "retweets": 78,
         "replies": 48,
         "quotes": 5,
         "bookmarks": 244,
-        "views": 370105
+        "views": 370220
       }
     },
     {
@@ -23105,7 +23495,7 @@
         "replies": 26,
         "quotes": 3,
         "bookmarks": 24,
-        "views": 6695
+        "views": 6730
       }
     },
     {
@@ -23325,7 +23715,7 @@
         "replies": 31,
         "quotes": 14,
         "bookmarks": 164,
-        "views": 372369
+        "views": 372466
       }
     },
     {
@@ -23379,7 +23769,7 @@
         "replies": 45,
         "quotes": 4,
         "bookmarks": 189,
-        "views": 61939
+        "views": 62068
       }
     },
     {
@@ -24187,8 +24577,8 @@
         "retweets": 129,
         "replies": 68,
         "quotes": 93,
-        "bookmarks": 568,
-        "views": 67930
+        "bookmarks": 567,
+        "views": 68034
       }
     },
     {
@@ -25285,12 +25675,12 @@
       "title_zh": "deepseek v4.1 flash 1214 在代理自动化任务上击败 claude opus 5.5",
       "excerpt_zh": "每项任务的成本降低 90% 以上",
       "engagement": {
-        "likes": 135,
+        "likes": 137,
         "retweets": 16,
         "replies": 13,
         "quotes": 3,
         "bookmarks": 19,
-        "views": 26972
+        "views": 27940
       }
     },
     {
@@ -25449,7 +25839,7 @@
         "replies": 14,
         "quotes": 2,
         "bookmarks": 15,
-        "views": 8406
+        "views": 8481
       }
     },
     {
@@ -25573,12 +25963,12 @@
       "title_zh": "Kimi K3.2 Flash 是我们首款用于日常工作的 Flash 型号，专为提高速度和成本效率而打造。",
       "excerpt_zh": "1M 上下文。原生图像和视频输入。今天在 Kimi Work、Kimi Code、https://Kimi.ai 和 Kimi 应用程序上推出。 🔗 技术博客：https://kimi.ai/blog/kimi-k3-2-flash",
       "engagement": {
-        "likes": 12566,
+        "likes": 12569,
         "retweets": 1156,
         "replies": 561,
         "quotes": 845,
-        "bookmarks": 1826,
-        "views": 1616782
+        "bookmarks": 1829,
+        "views": 1640021
       }
     },
     {
@@ -26117,12 +26507,12 @@
       "title_zh": "我们最近试行了人工智能自我改进的速度限制。",
       "excerpt_zh": "在 14 天内，新的内部前沿模型可以用于安全和其他工作，但不能用于构建功能更强大的模型。我们正在分享我们所学到的知识，以告知其他实验室和政策制定者",
       "engagement": {
-        "likes": 4396,
+        "likes": 4402,
         "retweets": 340,
-        "replies": 784,
+        "replies": 790,
         "quotes": 431,
         "bookmarks": 1476,
-        "views": 1137942
+        "views": 1140848
       }
     },
     {
@@ -26498,7 +26888,7 @@
         "replies": 6,
         "quotes": 5,
         "bookmarks": 1,
-        "views": 3915
+        "views": 3928
       }
     },
     {
@@ -26768,6 +27158,21 @@
       }
     },
     {
+      "id": "6d26ac90d567a10a",
+      "title": "财经早知道｜DeepSeek被爆将首次向普通用户收费，不包月，按量计费",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtZ3J4R0RoUHBmeTJhcW0xVzdVdzVsNUowS1ViTjJXQ2l6UmNqYzRvVGxtSVM4MFFkQ0dWTlUzOURyX0xlanE0bzh0TExPYm94NENMMWtSQW1ueE9kUVJpQmlR?oc=5",
+      "source_id": "caixin",
+      "source_name": "财新",
+      "source_home": "https://www.caixin.com",
+      "published": "2026-12-22T06:55:00+08:00",
+      "excerpt": "",
+      "lang": "zh",
+      "region": "cn",
+      "models": [],
+      "topics": [],
+      "types": []
+    },
+    {
       "id": "7bb41c064a3ac689",
       "title": "Claude Opus 5.6 and Sonnet 5.6 are now available on Perplexity.",
       "url": "https://x.com/perplexity_ai/status/2135146531926003938",
@@ -26798,7 +27203,7 @@
         "replies": 60,
         "quotes": 14,
         "bookmarks": 35,
-        "views": 63294
+        "views": 63384
       }
     },
     {
@@ -26828,7 +27233,7 @@
         "replies": 0,
         "quotes": 0,
         "bookmarks": 5,
-        "views": 826
+        "views": 827
       }
     },
     {
@@ -26854,11 +27259,11 @@
       "excerpt_zh": "26 个字母在物理模拟中教自己穿过一个房间，然后进行比赛。由 @TylerNishida 使用 Opus 5.6 构建。",
       "engagement": {
         "likes": 8563,
-        "retweets": 414,
+        "retweets": 415,
         "replies": 365,
-        "quotes": 198,
+        "quotes": 199,
         "bookmarks": 1432,
-        "views": 834051
+        "views": 835461
       }
     },
     {
@@ -27124,12 +27529,12 @@
       "title_zh": "人工智能通常是用未来的术语来描述的，但我们的团队在 2026 年取得的进步表明了……",
       "excerpt_zh": "技术已经在改善生活并加速进步。我们的一年回顾——从前沿模型到科学发现，再到太空中的 TPU",
       "engagement": {
-        "likes": 409,
+        "likes": 413,
         "retweets": 37,
-        "replies": 60,
-        "quotes": 8,
+        "replies": 61,
+        "quotes": 7,
         "bookmarks": 76,
-        "views": 59630
+        "views": 59895
       }
     },
     {
@@ -27227,12 +27632,12 @@
       "title_zh": "隆重推出 GPT-6.2 Cyber​​——我们寻找漏洞、编写补丁和红队的最佳模型……",
       "excerpt_zh": "发布前的这些修复。通过与维护人员合作，我们还了解到，对于每个人来说，使用前沿模型尽快发现和报告错误是多么重要",
       "engagement": {
-        "likes": 11305,
+        "likes": 11306,
         "retweets": 843,
         "replies": 752,
-        "quotes": 634,
+        "quotes": 635,
         "bookmarks": 1764,
-        "views": 2133644
+        "views": 2138072
       }
     },
     {
@@ -27283,12 +27688,12 @@
       "title_zh": "隆重推出 Voxtral 3.1，面向 AI 原生者的多语言转录和语音模型，以及……",
       "excerpt_zh": "需要将通话、会议和录音保存在欧洲、美国或自己的服务器上的企业团队。这是新内容🧵",
       "engagement": {
-        "likes": 4043,
+        "likes": 4044,
         "retweets": 357,
         "replies": 173,
-        "quotes": 136,
-        "bookmarks": 1048,
-        "views": 239249
+        "quotes": 138,
+        "bookmarks": 1049,
+        "views": 239632
       }
     },
     {
@@ -27524,12 +27929,12 @@
       "title_zh": "最后一件事：在假期期间，我们将合格付费计划的使用限额提高至 2 倍，直至 1 月 3 日下午 4 点（太平洋时间）。",
       "excerpt_zh": "详细信息和条款如下。 https://x.com/ClaudeDevs/status/2135099285721289000?a=6Za1y3EQqGqleUfpr3w&s=20 节日快乐！ 1 月 3 日之前，我们为您提供高达 2 倍的使用次数",
       "engagement": {
-        "likes": 4661,
+        "likes": 4660,
         "retweets": 160,
         "replies": 96,
         "quotes": 118,
         "bookmarks": 397,
-        "views": 442569
+        "views": 442838
       }
     },
     {
@@ -27635,10 +28040,10 @@
       "engagement": {
         "likes": 141,
         "retweets": 14,
-        "replies": 22,
+        "replies": 21,
         "quotes": 5,
         "bookmarks": 22,
-        "views": 11939
+        "views": 11972
       }
     },
     {
@@ -27722,12 +28127,12 @@
       "title_zh": "克劳德作品 5.6 和十四行诗 5.6 在这里：",
       "excerpt_zh": "隆重推出 Claude Opus 5.6 和 Claude Sonnet 5.6，这两个更加智能的编码、分析和设计模型，在高风险领域提供强有力的保障。",
       "engagement": {
-        "likes": 19708,
-        "retweets": 1337,
-        "replies": 1042,
-        "quotes": 579,
+        "likes": 19714,
+        "retweets": 1338,
+        "replies": 1048,
+        "quotes": 580,
         "bookmarks": 1079,
-        "views": 998265
+        "views": 1000654
       }
     },
     {
@@ -27762,7 +28167,7 @@
         "replies": 51,
         "quotes": 9,
         "bookmarks": 545,
-        "views": 121732
+        "views": 122023
       }
     },
     {
@@ -27791,12 +28196,12 @@
       "title_zh": "隆重推出 Claude Opus 5.6 和 Claude Sonnet 5.6，这两个更智能的编码模型……",
       "excerpt_zh": "分析、设计，在高风险领域有强有力的保障。",
       "engagement": {
-        "likes": 102645,
-        "retweets": 10100,
-        "replies": 4193,
-        "quotes": 8436,
-        "bookmarks": 14821,
-        "views": 17293760
+        "likes": 102664,
+        "retweets": 10102,
+        "replies": 4194,
+        "quotes": 8434,
+        "bookmarks": 14820,
+        "views": 17320777
       }
     },
     {
@@ -28541,12 +28946,12 @@
       "title_zh": "GPT-6.3 Astra 在 OpenAI API 的快速模式下的中值输出速度提高了 48%。",
       "excerpt_zh": "由 @Vercel AI Gateway 在实时流量中测量： 12 月 16 日：124 代币/秒 12 月 18 日：183 代币/秒 (+48%) 在发布时尝试过快速模式吗？再次运行该提示。",
       "engagement": {
-        "likes": 2452,
+        "likes": 2451,
         "retweets": 112,
         "replies": 152,
         "quotes": 66,
         "bookmarks": 201,
-        "views": 175400
+        "views": 175666
       }
     },
     {
@@ -28742,7 +29147,7 @@
         "replies": 39,
         "quotes": 17,
         "bookmarks": 358,
-        "views": 57351
+        "views": 57475
       }
     },
     {
@@ -29169,12 +29574,12 @@
       "title_zh": "我们正在发布有关如何训练模型保持一致的技术概述，以及我们如何……",
       "excerpt_zh": "评估我们的对齐方法的有效性。在这里阅读更多信息：https://www.anthropic.com/research/aligning-claude",
       "engagement": {
-        "likes": 4032,
-        "retweets": 367,
-        "replies": 700,
+        "likes": 4033,
+        "retweets": 368,
+        "replies": 699,
         "quotes": 220,
-        "bookmarks": 1973,
-        "views": 612663
+        "bookmarks": 1972,
+        "views": 613931
       }
     },
     {
@@ -29491,7 +29896,7 @@
         "replies": 3,
         "quotes": 3,
         "bookmarks": 15,
-        "views": 4730
+        "views": 4741
       }
     },
     {
@@ -29581,7 +29986,7 @@
         "replies": 23,
         "quotes": 3,
         "bookmarks": 27,
-        "views": 11429
+        "views": 11463
       }
     },
     {
@@ -29704,12 +30109,12 @@
       "title_zh": "基准综述！ （剧透：这样的前沿。非常 Purreto。很多内容。哇。）",
       "excerpt_zh": "⭐ 亮点： 1. Mistral 5 在人工分析和 Agent Arena 指数上设定了新的帕累托前沿 2. #1-2 企业工作开放模型（GDP.pdf、AA-Briefcase、Arena Work Index、AA Finance & Accounting Index）",
       "engagement": {
-        "likes": 3323,
+        "likes": 3322,
         "retweets": 313,
         "replies": 136,
         "quotes": 76,
-        "bookmarks": 383,
-        "views": 173892
+        "bookmarks": 382,
+        "views": 174045
       }
     },
     {
@@ -29772,12 +30177,12 @@
       "title_zh": "您对 Nemotron 3.5 Decision 有疑问，因此我们将回答一些问题。 👇",
       "excerpt_zh": "多项选择、概率和类别限制。您还想了解什么？",
       "engagement": {
-        "likes": 329,
+        "likes": 328,
         "retweets": 38,
         "replies": 50,
         "quotes": 3,
         "bookmarks": 57,
-        "views": 22558
+        "views": 22622
       }
     },
     {
@@ -29999,7 +30404,7 @@
         "replies": 13,
         "quotes": 0,
         "bookmarks": 12,
-        "views": 6349
+        "views": 6368
       }
     },
     {
@@ -30261,7 +30666,7 @@
         "replies": 21,
         "quotes": 4,
         "bookmarks": 8,
-        "views": 8138
+        "views": 8178
       }
     },
     {
@@ -30329,12 +30734,12 @@
       "title_zh": "从癌症疫苗研究和追踪海洋野生动物到加快 10 个最常被引用的项目中的 9 个项目的速度……",
       "excerpt_zh": "开源模拟工具中，科学家们正在使用 @Antigravity 中的 Gemini 模型来分析数据、编写代码并加快工作速度。 🧵",
       "engagement": {
-        "likes": 1965,
+        "likes": 1967,
         "retweets": 194,
-        "replies": 199,
+        "replies": 200,
         "quotes": 64,
-        "bookmarks": 239,
-        "views": 148552
+        "bookmarks": 240,
+        "views": 150114
       }
     },
     {
@@ -30357,12 +30762,12 @@
       "title_zh": "我们正在通过新程序 OpenAI Voyager 将人工智能的前沿扩展到我们的实验室之外，给予……",
       "excerpt_zh": "公司和研究人员可以获得人工智能能力的下一个重大飞跃，以解决长期存在的问题并实现以前不可能的结果。该程序中的第一个模型是 GPT-Ada",
       "engagement": {
-        "likes": 55648,
-        "retweets": 6066,
-        "replies": 3014,
-        "quotes": 5052,
-        "bookmarks": 17283,
-        "views": 12432978
+        "likes": 55669,
+        "retweets": 6068,
+        "replies": 3019,
+        "quotes": 5054,
+        "bookmarks": 17281,
+        "views": 12453117
       }
     },
     {
@@ -30821,7 +31226,7 @@
         "replies": 0,
         "quotes": 0,
         "bookmarks": 16,
-        "views": 1536
+        "views": 1537
       }
     },
     {
@@ -32386,7 +32791,7 @@
         "replies": 17,
         "quotes": 3,
         "bookmarks": 19,
-        "views": 7899
+        "views": 7906
       }
     },
     {
@@ -32589,12 +32994,12 @@
       "title_zh": "搬到双子座？您可以随身携带其他人工智能应用程序中的记忆和聊天记录。",
       "excerpt_zh": "方法如下：",
       "engagement": {
-        "likes": 13832,
-        "retweets": 1219,
-        "replies": 606,
-        "quotes": 530,
-        "bookmarks": 7938,
-        "views": 2386281
+        "likes": 13839,
+        "retweets": 1222,
+        "replies": 609,
+        "quotes": 531,
+        "bookmarks": 7933,
+        "views": 2414983
       }
     },
     {
@@ -32678,8 +33083,8 @@
         "retweets": 465,
         "replies": 144,
         "quotes": 172,
-        "bookmarks": 1412,
-        "views": 470502
+        "bookmarks": 1411,
+        "views": 470699
       }
     },
     {
@@ -33173,12 +33578,12 @@
       "title_zh": "Anthropic 的开发者强烈反对已正式打破 GitHub 记录",
       "excerpt_zh": "文章网址：https://twitter.com/hanoverr56/status/2134663585133412667 评论网址：https://news.ycombinator.com/item?id=50983734 积分：572 # 评论：273",
       "engagement": {
-        "likes": 3853,
+        "likes": 3852,
         "retweets": 267,
         "replies": 44,
         "quotes": 39,
         "bookmarks": 577,
-        "views": 318102
+        "views": 318155
       }
     },
     {
@@ -33837,7 +34242,7 @@
         "replies": 79,
         "quotes": 42,
         "bookmarks": 57,
-        "views": 39729
+        "views": 40030
       }
     },
     {
@@ -34697,8 +35102,8 @@
         "retweets": 85,
         "replies": 1114,
         "quotes": 706,
-        "bookmarks": 1035,
-        "views": 2409104
+        "bookmarks": 1036,
+        "views": 2409745
       }
     },
     {
@@ -34847,6 +35252,25 @@
       "types": [
         "business"
       ]
+    },
+    {
+      "id": "f15ffeea593d31ff",
+      "title": "当“打码”不再是秘密，GPT-6.3 撕开了“安全”的新裂缝",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CWjVEWE1NT0xGRjAzcThkUnFJNktVSnNwQ1hPU0JMVnFHaHk4QThia1JZLW5oQ3h1WHpadGstV0QxOW1SU2VTYWNURmE1MERM?oc=5",
+      "source_id": "36kr",
+      "source_name": "36氪",
+      "source_home": "https://www.36kr.com",
+      "published": "2026-12-20T20:19:49+08:00",
+      "excerpt": "",
+      "lang": "zh",
+      "region": "cn",
+      "models": [
+        "gpt"
+      ],
+      "topics": [
+        "safety"
+      ],
+      "types": []
     },
     {
       "id": "4e6cb71596854eeb",
@@ -35817,412 +36241,6 @@
       "types": [
         "business"
       ]
-    },
-    {
-      "id": "cc286b93a6c4fdd4",
-      "title": "看病前先问AI？ChatGPT上线新功能，网友：医生要有压力了",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Vb1M3Y0JjZlFWTGZEZHhkY0tOZkRxUFdUSkN4X1lPUklWOVdQT0VTTDZCODlfc05XM0lGaUdsb3RubWlhYW80YktkNGZOQQ?oc=5",
-      "source_id": "36kr",
-      "source_name": "36氪",
-      "source_home": "https://www.36kr.com",
-      "published": "2026-12-20T15:59:00+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [],
-      "types": [
-        "release",
-        "product"
-      ]
-    },
-    {
-      "id": "68a17b88e0a0606e",
-      "title": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jNXozX1VxVEdBMmxyY0FSQXhVcGFXTzZ1dnMwNnVpWGxRTjBtZGx1UXJ0MHo5YXRENGhGSjFBUzRyRHQ1cHR2azR3cWNjN2VJ?oc=5",
-      "source_id": "36kr",
-      "source_name": "36氪",
-      "source_home": "https://www.36kr.com",
-      "published": "2026-12-20T15:56:00+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [],
-      "types": []
-    },
-    {
-      "id": "41612d40c41ada63",
-      "title": "纳德拉重磅发声：AI正在向全球征收永久性税赋 深度解读科技巨头警示背后的行业趋势",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4QkpPYmQySy1JOVdMQzk3UXQwYlloa09HNXJtblJvMUhvM3ZWUXhYUFFhRTZHbURieWJxSVZYMFRYckVTZGJKZnJXRmRyd3h4a0FB?oc=5",
-      "source_id": "36kr",
-      "source_name": "36氪",
-      "source_home": "https://www.36kr.com",
-      "published": "2026-12-20T15:56:00+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [],
-      "types": []
-    },
-    {
-      "id": "08370e2544ea9640",
-      "title": "Can Archives Remain Open in the Age of AI?",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-      "source_id": "hackernews",
-      "source_name": "Hacker News",
-      "source_home": "https://news.ycombinator.com/",
-      "published": "2026-12-20T15:51:46+08:00",
-      "excerpt": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 65 # Comments: 26",
-      "lang": "en",
-      "region": "intl",
-      "models": [],
-      "topics": [],
-      "types": [],
-      "title_zh": "人工智能时代档案还能保持开放吗？",
-      "excerpt_zh": "文章网址：https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ 评论网址：https://news.ycombinator.com/item?id=50974465 积分：65 # 评论：26",
-      "engagement": {
-        "points": 65,
-        "comments": 26
-      }
-    },
-    {
-      "id": "c9ecaafa6b95b2ec",
-      "title": "Gemini Helium等模型命名被网友吐槽 Google承诺将改进命名提高辨识度",
-      "url": "https://cnbeta.com.tw/articles/tech/1591610.htm",
-      "source_id": "cnbeta",
-      "source_name": "cnBeta",
-      "source_home": "https://www.cnbeta.com.tw/",
-      "published": "2026-12-20T15:45:57+08:00",
-      "excerpt": "Google日前发布新模型 Gemini Helium (氦)，该模型定位为响应更快且成本更低的日常任务模型，用于接替Google在 11 月份推出的 Gemini 4 Hydrogen (氢)。 阅读全文",
-      "lang": "zh",
-      "region": "cn",
-      "models": [
-        "gemini"
-      ],
-      "topics": [],
-      "types": [
-        "release",
-        "product"
-      ]
-    },
-    {
-      "id": "c5a6378c153dbdc2",
-      "title": "Grok Build云端智能体新增macOS虚拟机 Linux版则支持Android模拟器",
-      "url": "https://cnbeta.com.tw/articles/tech/1591608.htm",
-      "source_id": "cnbeta",
-      "source_name": "cnBeta",
-      "source_home": "https://www.cnbeta.com.tw/",
-      "published": "2026-12-20T15:45:06+08:00",
-      "excerpt": "Grok Build 日前为开发者们带来 macOS 云端虚拟机的支持，开发者可以让云端智能体在 macOS 虚拟机里使用 Xcode 构建 iOS 应用、运行模拟器测试、为代码提交生成截图和演示视频等。 阅读全文",
-      "lang": "zh",
-      "region": "cn",
-      "models": [
-        "grok"
-      ],
-      "topics": [
-        "coding",
-        "agent"
-      ],
-      "types": []
-    },
-    {
-      "id": "0eea4f9e6509db71",
-      "title": "开源社区反击Anthropic，「MIT+No Claude」许可证爆火，800+仓库已采用",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kZTFxQXoxUU85LWhyWlh6bFVrR1NOSndLSVZQc01uYkpwbGlONEFZSXFobDZJWjlCcWJ1LVFrN3VRVi1DWjB5azR5cHB1dw?oc=5",
-      "source_id": "36kr",
-      "source_name": "36氪",
-      "source_home": "https://www.36kr.com",
-      "published": "2026-12-20T15:44:00+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [
-        "claude"
-      ],
-      "topics": [],
-      "types": [
-        "opensource"
-      ]
-    },
-    {
-      "id": "bfc7a241ab24be0d",
-      "title": "博主教我学 AI，ChatGPT 却说这是在毁掉我？",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80QlJQQnluQTN0MUZ4aFozdGc3MzF0TjNNUnRTb05YMzQ1SXlTYWZvTWNuYnF6UERSOGtWdXNKbmhXbEZpMlhlTTdmVmNQdw?oc=5",
-      "source_id": "36kr",
-      "source_name": "36氪",
-      "source_home": "https://www.36kr.com",
-      "published": "2026-12-20T15:40:00+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [
-        "gpt"
-      ],
-      "topics": [],
-      "types": []
-    },
-    {
-      "id": "813c1bc9eeecb81b",
-      "title": "Hy4 holding its own on NL2Repo-Pro — solid results among Chinese models, especially the +12.1 jump on 2026 repos.",
-      "url": "https://x.com/TencentHunyuan/status/2134553548277047554",
-      "source_id": "x-hunyuan",
-      "source_name": "混元（推特）",
-      "source_home": "https://x.com/TencentHunyuan",
-      "published": "2026-12-20T15:36:38+08:00",
-      "excerpt": "Specs → full libraries is still hard. Nice benchmark. 🤝 💡LEADERBOARD UPDATE: all eight systems now have per-task results on all 150 libraries",
-      "lang": "en",
-      "region": "cn",
-      "models": [
-        "hunyuan"
-      ],
-      "topics": [],
-      "types": [
-        "review",
-        "product"
-      ],
-      "platforms": [
-        "x"
-      ],
-      "title_zh": "Hy4 在 NL2Repo-Pro 上保持领先地位——在中国模型中取得了不错的成绩，尤其是 2026 年回购的+12.1 跃升。",
-      "excerpt_zh": "规格 → 完整的库仍然很难。不错的基准。 🤝 💡排行榜更新：所有八个系统现在都有所有 150 个库的每个任务结果",
-      "engagement": {
-        "likes": 194,
-        "retweets": 6,
-        "replies": 17,
-        "quotes": 5,
-        "bookmarks": 26,
-        "views": 20565
-      }
-    },
-    {
-      "id": "a0c0c64c17a5c1a3",
-      "title": "开源社区推出“MIT + NO Claude”许可证，限制 Anthropic 使用相关成果",
-      "url": "https://ithome.com/1/044/724.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "source_home": "https://www.ithome.com/",
-      "published": "2026-12-20T15:09:23+08:00",
-      "excerpt": "IT之家 12 月 20 日消息，当地时间 12 月 19 日，针对 Anthropic 宣布将在下一代 Opus 模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为 MITNC（MIT + NO Claude）的新许可证。 MIT 许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许可文本。",
-      "lang": "zh",
-      "region": "cn",
-      "models": [
-        "claude"
-      ],
-      "topics": [
-        "text",
-        "coding"
-      ],
-      "types": [
-        "release",
-        "research",
-        "policy",
-        "opensource"
-      ]
-    },
-    {
-      "id": "3faecfb78867a219",
-      "title": "谷歌财经应用登陆 iOS 平台，提供 AI 驱动的金融问答功能",
-      "url": "https://ithome.com/1/044/723.htm",
-      "source_id": "ithome",
-      "source_name": "IT之家",
-      "source_home": "https://www.ithome.com/",
-      "published": "2026-12-20T15:06:09+08:00",
-      "excerpt": "IT之家 12 月 20 日消息，谷歌本周（12 月 17 日）宣布，谷歌财经（Google Finance）应用程序现已在全球范围登陆 iOS 平台。借助这款全新应用，用户可以更便捷地随时掌握市场动态。 IT之家了解到，这款应用可以让用户立即了解突发新闻及自选行情变化。并借助交互式图表和“关键时刻”功能，深入解析股价波动背后的原因。 同时，该应用还可创建或修改投资组合，集中查看持仓情况，数据将在网页版和移动版间无缝同步。",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [],
-      "types": [
-        "release",
-        "business",
-        "product"
-      ]
-    },
-    {
-      "id": "62e14c7d0fbe3eab",
-      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hTl9KdmFscGJQQnNlWHgtSTE1ZTJMWGNELUhzeWNRLUM3bFM0SnhXanZpWHVEbHVYUUJFTFdjZzgyUEJ4SmJoRHBZYkthYzhVZUVMVw?oc=5",
-      "source_id": "qbitai",
-      "source_name": "量子位",
-      "source_home": "https://www.qbitai.com",
-      "published": "2026-12-20T15:02:36+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [],
-      "types": []
-    },
-    {
-      "id": "3b1c2060568b613f",
-      "title": "地平线余凯：闭幕致辞",
-      "url": "https://leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "source_home": "https://www.leiphone.com/",
-      "published": "2026-12-20T14:56:00+08:00",
-      "excerpt": "感谢大家来参加生态大会。 这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享。 我也看到，具身智能、物理 AI 确实是当今这个时代最激动人心、最让人充满遐想向往，也是在飞速演进的领域。我相信我们每年在这边的汇聚，其实都能感受到这样一个时代前进的脉搏。",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [
-        "robotics"
-      ],
-      "types": []
-    },
-    {
-      "id": "d841e0f06452d6b5",
-      "title": "XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）",
-      "url": "https://oschina.net/news/504409",
-      "source_id": "oschina",
-      "source_name": "开源中国",
-      "source_home": "https://www.oschina.net/news",
-      "published": "2026-12-20T14:34:32+08:00",
-      "excerpt": "Release Notes 【本地版（Desk 桌面端）】 1、【多模态】模型会话支持图片：模型会话需要传递文件给LLM时，当会话模型支持多模态时，图片直接传递给LLM处理；其他情况下仅传递给LLM的相关文件路径，LLM借助工具处理； 2、【性能】会话性能强化： 会话数据加载优化，进入会话仅查询加载正文数据，展开会话过程时异步加载步...",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [
-        "multimodal"
-      ],
-      "types": [
-        "release",
-        "opensource"
-      ]
-    },
-    {
-      "id": "417ea60b79b0e8ca",
-      "title": "Claude Sabotaged Latest Strata Release",
-      "url": "https://twitter.com/coldniko/status/2134318279757865235",
-      "source_id": "hackernews",
-      "source_name": "Hacker News",
-      "source_home": "https://news.ycombinator.com/",
-      "published": "2026-12-20T14:17:48+08:00",
-      "excerpt": "Article URL: https://twitter.com/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50973966 Points: 35 # Comments: 13",
-      "lang": "en",
-      "region": "intl",
-      "models": [
-        "claude"
-      ],
-      "topics": [],
-      "types": [
-        "release"
-      ],
-      "title_zh": "克劳德破坏了最新的 Strata 版本",
-      "excerpt_zh": "文章网址：https://twitter.com/coldniko/status/2134318279757865235 评论网址：https://news.ycombinator.com/item?id=50973966 积分：35 # 评论：13",
-      "engagement": {
-        "likes": 2511,
-        "retweets": 339,
-        "replies": 150,
-        "quotes": 190,
-        "bookmarks": 412,
-        "views": 415967
-      }
-    },
-    {
-      "id": "08ba7c8f6f9e435d",
-      "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
-      "url": "https://leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
-      "source_id": "leiphone",
-      "source_name": "雷峰网",
-      "source_home": "https://www.leiphone.com/",
-      "published": "2026-12-20T13:01:00+08:00",
-      "excerpt": "大模型冲击下，不降反升的VLA 的老祖，亲手给 VLA 动了刀。 作者丨 卢纪锴 编辑丨 齐铖湧 就在刚刚，Physical Intelligence（以下简称 PI）发布新一代机器人基础模型 π₁。长程任务跨度暴涨 10 倍，来到 7 分钟，却依旧被网友调侃 \"最后一舞\"。 这个调侃针对的其实不是 π₁ 本身，是它发布的时机。 两天前，12 月 14 日，OpenAI 推出 Skydive。",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [
-        "robotics"
-      ],
-      "types": [
-        "release",
-        "business"
-      ]
-    },
-    {
-      "id": "66f6c8ca0a0bff0f",
-      "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
-      "url": "https://ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
-      "source_id": "ft",
-      "source_name": "Financial Times",
-      "source_home": "https://www.ft.com/artificial-intelligence",
-      "published": "2026-12-20T13:00:11+08:00",
-      "excerpt": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
-      "lang": "en",
-      "region": "intl",
-      "models": [],
-      "topics": [],
-      "types": [],
-      "title_zh": "国防部将与人工智能初创公司合作，从乌克兰汲取战场教训",
-      "excerpt_zh": "英国政府与 Valarian 达成协议之际，人们对依赖外国供应商和冲突准备的担忧加剧"
-    },
-    {
-      "id": "935e2d8fa3ae4412",
-      "title": "Year in a word: P(doom)",
-      "url": "https://ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
-      "source_id": "ft",
-      "source_name": "Financial Times",
-      "source_home": "https://www.ft.com/artificial-intelligence",
-      "published": "2026-12-20T13:00:02+08:00",
-      "excerpt": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
-      "lang": "en",
-      "region": "intl",
-      "models": [],
-      "topics": [],
-      "types": [],
-      "title_zh": "年份一句话：P（厄运）",
-      "excerpt_zh": "评估人类在人工智能末日中幸存机会的准统计尝试"
-    },
-    {
-      "id": "5228f672abdedc1b",
-      "title": "Only one-third of English schools have meaningful AI policies",
-      "url": "https://ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1",
-      "source_id": "ft",
-      "source_name": "Financial Times",
-      "source_home": "https://www.ft.com/artificial-intelligence",
-      "published": "2026-12-20T13:00:02+08:00",
-      "excerpt": "Educators call for greater insights and guidance on use of the technology by students",
-      "lang": "en",
-      "region": "intl",
-      "models": [],
-      "topics": [],
-      "types": [],
-      "title_zh": "只有三分之一的英国学校制定了有意义的人工智能政策",
-      "excerpt_zh": "教育工作者呼吁对学生使用该技术提供更深入的见解和指导"
-    },
-    {
-      "id": "209a99fb21bb3f92",
-      "title": "Europe warned of threat to tax revenues from AI revolution",
-      "url": "https://ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
-      "source_id": "ft",
-      "source_name": "Financial Times",
-      "source_home": "https://www.ft.com/artificial-intelligence",
-      "published": "2026-12-20T13:00:02+08:00",
-      "excerpt": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
-      "lang": "en",
-      "region": "intl",
-      "models": [],
-      "topics": [],
-      "types": [],
-      "title_zh": "欧洲警告人工智能革命对税收收入的威胁",
-      "excerpt_zh": "专家警告称，如果更多工作实现自动化，政府必须“紧急”制定如何替代劳动力收入的策略"
-    },
-    {
-      "id": "266ebb27ecd5e71a",
-      "title": "大疆影石涨价接力，AI账单传给了Vlog神器",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHa085RkM0bmZnTHpxMXlVVDJjZHl5TlQtbGFaRWQ3QVdBZWE4Rk8xTzFWYzZBakRUMEtrc3pFdUR5aVlkY3otT2Mzdk96OVJs?oc=5",
-      "source_id": "36kr",
-      "source_name": "36氪",
-      "source_home": "https://www.36kr.com",
-      "published": "2026-12-20T12:53:44+08:00",
-      "excerpt": "",
-      "lang": "zh",
-      "region": "cn",
-      "models": [],
-      "topics": [],
-      "types": []
     }
   ]
 }
